@@ -85,7 +85,7 @@
     { id: "brand", key: "gal.tab3" }
   ];
 
-  var galState = { tab: "detail", set: null, items: [], dict: null, idx: 0 };
+  var galState = { tab: "detail", set: null, setAuto: true, items: [], dict: null, idx: 0 };
 
   var STORAGE_KEY = "essenge.lang";
 
@@ -211,7 +211,7 @@
     if (!tabsEl || !grid) return;
     var dict = window.I18N[lang] || window.I18N.en;
     galState.dict = dict;
-    if (!galState.set) galState.set = defaultSet(lang);
+    if (!galState.set || galState.setAuto) galState.set = defaultSet(lang);
 
     tabsEl.innerHTML = "";
     TABS.forEach(function (tb) {
@@ -239,6 +239,7 @@
         b.setAttribute("aria-pressed", galState.set === s.id ? "true" : "false");
         b.addEventListener("click", function () {
           galState.set = s.id;
+          galState.setAuto = false;
           buildGallery(document.body.getAttribute("data-lang") || "en");
         });
         setsEl.appendChild(b);
