@@ -149,7 +149,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. All rights reserved.",
     "footer.note": "Brand and product information site. Availability and packaging vary by market.",
-    "footer.contact": "Product safety contact"
+    "footer.contact": "Product safety contact",
+
+    /* film & gallery */
+    "nav.film": "Film",
+    "nav.gallery": "Gallery",
+    "film.eyebrow": "SALON FILM",
+    "film.title": "Watch the result, not the claim.",
+    "film.desc": "Three short films shot in the salon: a full application, straight and permed finishes, and the same routine with Korean and Chinese captions.",
+    "film.badge": "Protein Silk Mask NON-WASH S1 · 150 ml · No rinse",
+    "film1.t": "Model film — two models",
+    "film1.d": "English and Korean captions, from damp hair to finish.",
+    "film2.t": "Straight & permed hair",
+    "film2.d": "One treatment, two textures — sleek straight and defined perm, both left in.",
+    "film3.t": "Korean & Chinese",
+    "film3.d": "The same routine for Chinese-speaking salons, with bilingual captions.",
+    "film.note": "Unedited salon footage. Results vary with hair condition and porosity.",
+    "brandfilm.eyebrow": "BRAND FILM",
+    "brandfilm.title": "The ESSENGE story, in one minute.",
+    "brandfilm.desc": "The narrated company film: where ESSENGE comes from, what we make, and where it ships.",
+    "brandfilm.note": "Korean narration.",
+    "gal.eyebrow": "DETAIL PAGES · ORIGINALS",
+    "gal.title": "Every page, every visual.",
+    "gal.desc": "Product detail pages in Korean, English and Chinese, the classic salon detail page, and the original brand and catalog visuals — upscaled, sharpened and shown full size.",
+    "gal.tab1": "S1 detail pages",
+    "gal.tab2": "Classic detail",
+    "gal.tab3": "Brand & catalog",
+    "gal.open": "View",
+    "gal.close": "Close",
+    "gal.note": "Tap any page to open it full size. Detail pages are shown in their original language.",
+    "gal.capProduct": "Product visual",
+    "gal.capCatalog": "Print catalog",
+    "gal.capPoster": "Poster",
+    "gal.capBack": "Catalog — back cover",
+    "gal.capEnCatalog": "English catalog 2026"
   };
 
   window.I18N.ko = {
@@ -299,6 +332,39 @@
 
     "footer.rights": "© 2026 (주)에센지프로페셔널. All rights reserved.",
     "footer.note": "브랜드·제품 안내 사이트입니다. 판매 여부와 포장은 시장에 따라 다릅니다.",
-    "footer.contact": "제품 안전 연락처"
+    "footer.contact": "제품 안전 연락처",
+
+    /* film & gallery */
+    "nav.film": "필름",
+    "nav.gallery": "갤러리",
+    "film.eyebrow": "살롱 필름",
+    "film.title": "결과로 보여드립니다.",
+    "film.desc": "살롱에서 촬영한 세 편의 짧은 영상입니다. 모발 전체 도포 과정, 스트레이트와 펌 마무리, 한국어·중국어 자막 버전을 담았습니다.",
+    "film.badge": "프로테인 실크 마스크 노워시 S1 · 150ml · 세정 불필요",
+    "film1.t": "모델 필름 — 모델 2인",
+    "film1.d": "영어·한국어 자막으로, 젖은 모발에서 마무리까지.",
+    "film2.t": "스트레이트와 펌 헤어",
+    "film2.d": "한 가지 트리트먼트로 스트레이트와 펌, 두 질감을 남깁니다.",
+    "film3.t": "한국어 · 중국어",
+    "film3.d": "중국어권 살롱을 위한 같은 사용법, 한·중 자막 버전.",
+    "film.note": "살롱에서 촬영한 원본 영상입니다. 결과는 모발 상태와 다공성에 따라 다를 수 있습니다.",
+    "brandfilm.eyebrow": "브랜드 필름",
+    "brandfilm.title": "에센지의 이야기, 1분.",
+    "brandfilm.desc": "나레이션으로 듣는 회사 소개 영상입니다. 에센지가 시작된 곳, 만드는 제품, 수출하는 시장을 담았습니다.",
+    "brandfilm.note": "한국어 나레이션.",
+    "gal.eyebrow": "상세페이지 · 원본",
+    "gal.title": "모든 페이지를, 원본 그대로.",
+    "gal.desc": "한국어·영어·중국어 상세페이지와 클래식 살롱 상세페이지, 드라이브 원본 브랜드·카탈로그 이미지를 업스케일·보정해 원본 크기로 담았습니다.",
+    "gal.tab1": "S1 상세페이지",
+    "gal.tab2": "클래식 상세",
+    "gal.tab3": "브랜드 · 카탈로그",
+    "gal.open": "크게 보기",
+    "gal.close": "닫기",
+    "gal.note": "페이지를 누르면 원본 크기로 열립니다. 상세페이지는 제작된 언어 그대로 표시됩니다.",
+    "gal.capProduct": "제품 연출컷",
+    "gal.capCatalog": "인쇄 카탈로그",
+    "gal.capPoster": "포스터",
+    "gal.capBack": "카탈로그 — 뒤표지",
+    "gal.capEnCatalog": "영어 카탈로그 2026"
   };
 })();

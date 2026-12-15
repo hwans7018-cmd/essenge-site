@@ -149,7 +149,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. สงวนลิขสิทธิ์",
     "footer.note": "เว็บไซต์ข้อมูลแบรนด์และสินค้า การจำหน่ายและบรรจุภัณฑ์แตกต่างกันตามตลาด",
-    "footer.contact": "ช่องทางติดต่อด้านความปลอดภัยสินค้า"
+    "footer.contact": "ช่องทางติดต่อด้านความปลอดภัยสินค้า",
+
+    /* film & gallery */
+    "nav.film": "ภาพยนตร์",
+    "nav.gallery": "แกลเลอรี",
+    "film.eyebrow": "ภาพยนตร์ซาลอน",
+    "film.title": "ดูผลลัพธ์จริง ไม่ใช่แค่คำโฆษณา",
+    "film.desc": "ภาพยนตร์สั้นสามเรื่องที่ถ่ายทำในซาลอน: ขั้นตอนการทาเต็มศีรษะ ผลลัพธ์ผมตรงและผมดัด และเวอร์ชันคำบรรยายภาษาเกาหลีและจีน",
+    "film.badge": "โปรตีนซิลค์มาสก์ NON-WASH S1 · 150 มล. · ไม่ต้องล้างออก",
+    "film1.t": "ภาพยนตร์โมเดล — สองโมเดล",
+    "film1.d": "คำบรรยายอังกฤษและเกาหลี ตั้งแต่ผมหมาดจนเสร็จ",
+    "film2.t": "ผมตรงและผมดัด",
+    "film2.d": "ทรีตเมนต์เดียว สองเท็กซ์เจอร์ ทั้งผมตรงเรียบและผมหยิกเด่น",
+    "film3.t": "เกาหลีและจีน",
+    "film3.d": "ขั้นตอนเดียวกันสำหรับซาลอนที่ใช้ภาษาจีน พร้อมคำบรรยายสองภาษา",
+    "film.note": "ฟุตเทจจากซาลอนไม่ได้ตัดต่อ ผลลัพธ์ขึ้นอยู่กับสภาพผม",
+    "brandfilm.eyebrow": "ภาพยนตร์แบรนด์",
+    "brandfilm.title": "เรื่องราวของ ESSENGE ในหนึ่งนาที",
+    "brandfilm.desc": "ภาพยนตร์แนะนำบริษัทพร้อมเสียงบรรยาย: จุดเริ่มต้นของ ESSENGE สินค้าที่เราผลิต และตลาดส่งออก",
+    "brandfilm.note": "เสียงบรรยายภาษาเกาหลี",
+    "gal.eyebrow": "หน้ารายละเอียด · ต้นฉบับ",
+    "gal.title": "ทุกหน้า ทุกภาพ ในต้นฉบับ",
+    "gal.desc": "หน้ารายละเอียดสินค้าภาษาเกาหลี อังกฤษ จีน หน้ารายละเอียดซาลอนแบบคลาสสิก และภาพแบรนด์/แคตตาล็อกจากต้นฉบับ ขยายและปรับความคมชัดแล้ว",
+    "gal.tab1": "หน้ารายละเอียด S1",
+    "gal.tab2": "รายละเอียดคลาสสิก",
+    "gal.tab3": "แบรนด์และแคตตาล็อก",
+    "gal.open": "ดูภาพเต็ม",
+    "gal.close": "ปิด",
+    "gal.note": "แตะหน้าใดก็ได้เพื่อเปิดขนาดเต็ม หน้ารายละเอียดแสดงในภาษาต้นฉบับ",
+    "gal.capProduct": "ภาพสินค้า",
+    "gal.capCatalog": "แคตตาล็อกสิ่งพิมพ์",
+    "gal.capPoster": "โปสเตอร์",
+    "gal.capBack": "แคตตาล็อก — ปกหลัง",
+    "gal.capEnCatalog": "แคตตาล็อกอังกฤษ 2026"
   };
 
   window.I18N.vi = {
@@ -299,7 +332,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. Bảo lưu mọi quyền.",
     "footer.note": "Trang thông tin thương hiệu và sản phẩm. Tình trạng bán và bao bì khác nhau theo thị trường.",
-    "footer.contact": "Liên hệ an toàn sản phẩm"
+    "footer.contact": "Liên hệ an toàn sản phẩm",
+
+    /* film & gallery */
+    "nav.film": "Phim",
+    "nav.gallery": "Thư viện",
+    "film.eyebrow": "PHIM SALON",
+    "film.title": "Hãy xem kết quả, không chỉ lời quảng cáo.",
+    "film.desc": "Ba đoạn phim ngắn quay tại salon: quy trình thoa toàn bộ mái tóc, kết quả tóc thẳng và tóc uốn, cùng phiên bản phụ đề Hàn – Trung.",
+    "film.badge": "Mặt nạ Protein Silk NON-WASH S1 · 150 ml · Không cần xả",
+    "film1.t": "Phim người mẫu — hai người mẫu",
+    "film1.d": "Phụ đề Anh – Hàn, từ tóc ẩm đến hoàn thiện.",
+    "film2.t": "Tóc thẳng và tóc uốn",
+    "film2.d": "Một sản phẩm, hai kết cấu — suôn thẳng và xoăn rõ nét.",
+    "film3.t": "Hàn và Trung",
+    "film3.d": "Cùng quy trình cho salon nói tiếng Trung, phụ đề song ngữ.",
+    "film.note": "Video quay tại salon, không dàn dựng. Kết quả tùy tình trạng tóc.",
+    "brandfilm.eyebrow": "PHIM THƯƠNG HIỆU",
+    "brandfilm.title": "Câu chuyện ESSENGE trong một phút.",
+    "brandfilm.desc": "Phim giới thiệu công ty có thuyết minh: ESSENGE bắt đầu từ đâu, chúng tôi làm gì và xuất khẩu đi đâu.",
+    "brandfilm.note": "Thuyết minh tiếng Hàn.",
+    "gal.eyebrow": "TRANG CHI TIẾT · BẢN GỐC",
+    "gal.title": "Mọi trang, mọi hình ảnh.",
+    "gal.desc": "Trang chi tiết sản phẩm tiếng Hàn, Anh, Trung; trang chi tiết salon cổ điển; và hình ảnh thương hiệu, catalogue gốc — đã phóng to và làm nét.",
+    "gal.tab1": "Trang chi tiết S1",
+    "gal.tab2": "Chi tiết cổ điển",
+    "gal.tab3": "Thương hiệu & catalogue",
+    "gal.open": "Xem",
+    "gal.close": "Đóng",
+    "gal.note": "Chạm vào trang để mở kích thước đầy đủ. Trang chi tiết hiển thị theo ngôn ngữ gốc.",
+    "gal.capProduct": "Hình sản phẩm",
+    "gal.capCatalog": "Catalogue in ấn",
+    "gal.capPoster": "Poster",
+    "gal.capBack": "Catalogue — bìa sau",
+    "gal.capEnCatalog": "Catalogue tiếng Anh 2026"
   };
 
   window.I18N.ms = {
@@ -449,7 +515,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. Hak cipta terpelihara.",
     "footer.note": "Laman maklumat jenama dan produk. Ketersediaan dan pembungkusan berbeza mengikut pasaran.",
-    "footer.contact": "Hubungan keselamatan produk"
+    "footer.contact": "Hubungan keselamatan produk",
+
+    /* film & gallery */
+    "nav.film": "Filem",
+    "nav.gallery": "Galeri",
+    "film.eyebrow": "FILEM SALON",
+    "film.title": "Lihat hasilnya, bukan sekadar dakwaan.",
+    "film.desc": "Tiga filem pendek yang dirakam di salun: proses sapuan penuh, hasil lurus dan kerinting, serta versi sari kata Korea dan Cina.",
+    "film.badge": "Protein Silk Mask NON-WASH S1 · 150 ml · Tanpa bilas",
+    "film1.t": "Filem model — dua model",
+    "film1.d": "Sari kata Inggeris dan Korea, dari rambut lembap hingga siap.",
+    "film2.t": "Rambut lurus dan kerinting",
+    "film2.d": "Satu rawatan, dua tekstur — lurus licin dan kerinting jelas.",
+    "film3.t": "Korea dan Cina",
+    "film3.d": "Rutin sama untuk salun berbahasa Cina, sari kata dwibahasa.",
+    "film.note": "Rakaman salun tanpa suntingan. Hasil bergantung pada keadaan rambut.",
+    "brandfilm.eyebrow": "FILEM JENAMA",
+    "brandfilm.title": "Kisah ESSENGE dalam satu minit.",
+    "brandfilm.desc": "Filem syarikat bernaratif: asal usul ESSENGE, produk kami dan pasaran eksport.",
+    "brandfilm.note": "Naratif bahasa Korea.",
+    "gal.eyebrow": "HALAMAN BUTIRAN · ASAL",
+    "gal.title": "Setiap halaman, setiap visual.",
+    "gal.desc": "Halaman butiran produk dalam Korea, Inggeris dan Cina, halaman butiran salun klasik, serta visual jenama dan katalog asal — diperbesar dan dipertajam.",
+    "gal.tab1": "Halaman butiran S1",
+    "gal.tab2": "Butiran klasik",
+    "gal.tab3": "Jenama & katalog",
+    "gal.open": "Lihat",
+    "gal.close": "Tutup",
+    "gal.note": "Ketik mana-mana halaman untuk buka saiz penuh. Halaman butiran dipaparkan dalam bahasa asalnya.",
+    "gal.capProduct": "Visual produk",
+    "gal.capCatalog": "Katalog cetakan",
+    "gal.capPoster": "Poster",
+    "gal.capBack": "Katalog — kulit belakang",
+    "gal.capEnCatalog": "Katalog Inggeris 2026"
   };
 
   window.I18N.es = {
@@ -599,7 +698,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. Todos los derechos reservados.",
     "footer.note": "Sitio de información de marca y producto. La disponibilidad y el envase varían según el mercado.",
-    "footer.contact": "Contacto de seguridad del producto"
+    "footer.contact": "Contacto de seguridad del producto",
+
+    /* film & gallery */
+    "nav.film": "Película",
+    "nav.gallery": "Galería",
+    "film.eyebrow": "PELÍCULA DE SALÓN",
+    "film.title": "Mira el resultado, no la promesa.",
+    "film.desc": "Tres cortos rodados en el salón: la aplicación completa, acabados liso y ondulado, y la versión con subtítulos en coreano y chino.",
+    "film.badge": "Mascarilla Protein Silk NON-WASH S1 · 150 ml · Sin aclarado",
+    "film1.t": "Película de modelos — dos modelos",
+    "film1.d": "Subtítulos en inglés y coreano, del cabello húmedo al acabado.",
+    "film2.t": "Cabello liso y ondulado",
+    "film2.d": "Un solo tratamiento, dos texturas: liso pulido y rizo definido.",
+    "film3.t": "Coreano y chino",
+    "film3.d": "El mismo ritual para salones de habla china, con subtítulos bilingües.",
+    "film.note": "Metraje real del salón sin editar. El resultado varía según el cabello.",
+    "brandfilm.eyebrow": "PELÍCULA DE MARCA",
+    "brandfilm.title": "La historia de ESSENGE, en un minuto.",
+    "brandfilm.desc": "La película corporativa narrada: el origen de ESSENGE, lo que fabricamos y los mercados de exportación.",
+    "brandfilm.note": "Narración en coreano.",
+    "gal.eyebrow": "PÁGINAS DE DETALLE · ORIGINALES",
+    "gal.title": "Todas las páginas, todas las imágenes.",
+    "gal.desc": "Páginas de producto en coreano, inglés y chino, la página clásica de salón y las imágenes originales de marca y catálogo: ampliadas y nítidas.",
+    "gal.tab1": "Páginas de S1",
+    "gal.tab2": "Detalle clásico",
+    "gal.tab3": "Marca y catálogo",
+    "gal.open": "Ver",
+    "gal.close": "Cerrar",
+    "gal.note": "Toca cualquier página para abrirla a tamaño completo. Las páginas se muestran en su idioma original.",
+    "gal.capProduct": "Imagen de producto",
+    "gal.capCatalog": "Catálogo impreso",
+    "gal.capPoster": "Póster",
+    "gal.capBack": "Catálogo — contraportada",
+    "gal.capEnCatalog": "Catálogo en inglés 2026"
   };
 
   window.I18N.pt = {
@@ -749,6 +881,39 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. Todos os direitos reservados.",
     "footer.note": "Site de informações de marca e produto. Disponibilidade e embalagem variam conforme o mercado.",
-    "footer.contact": "Contato de segurança do produto"
+    "footer.contact": "Contato de segurança do produto",
+
+    /* film & gallery */
+    "nav.film": "Filme",
+    "nav.gallery": "Galeria",
+    "film.eyebrow": "FILME DE SALÃO",
+    "film.title": "Veja o resultado, não a promessa.",
+    "film.desc": "Três curtas gravados no salão: a aplicação completa, acabamentos liso e cacheado, e a versão com legendas em coreano e chinês.",
+    "film.badge": "Máscara Protein Silk NON-WASH S1 · 150 ml · Sem enxágue",
+    "film1.t": "Filme de modelos — duas modelos",
+    "film1.d": "Legendas em inglês e coreano, do cabelo úmido ao acabamento.",
+    "film2.t": "Cabelo liso e cacheado",
+    "film2.d": "Um tratamento, duas texturas — liso polido e cacheado definido.",
+    "film3.t": "Coreano e chinês",
+    "film3.d": "O mesmo ritual para salões de língua chinesa, com legendas bilíngues.",
+    "film.note": "Filmagem real do salão, sem edição. O resultado varia conforme o cabelo.",
+    "brandfilm.eyebrow": "FILME DA MARCA",
+    "brandfilm.title": "A história da ESSENGE, em um minuto.",
+    "brandfilm.desc": "O filme institucional narrado: a origem da ESSENGE, o que produzimos e os mercados de exportação.",
+    "brandfilm.note": "Narração em coreano.",
+    "gal.eyebrow": "PÁGINAS DE DETALHE · ORIGINAIS",
+    "gal.title": "Todas as páginas, todas as imagens.",
+    "gal.desc": "Páginas de produto em coreano, inglês e chinês, a página clássica de salão e as imagens originais de marca e catálogo — ampliadas e nítidas.",
+    "gal.tab1": "Páginas do S1",
+    "gal.tab2": "Detalhe clássico",
+    "gal.tab3": "Marca e catálogo",
+    "gal.open": "Ver",
+    "gal.close": "Fechar",
+    "gal.note": "Toque em qualquer página para abrir em tamanho real. As páginas aparecem no idioma original.",
+    "gal.capProduct": "Imagem do produto",
+    "gal.capCatalog": "Catálogo impresso",
+    "gal.capPoster": "Cartaz",
+    "gal.capBack": "Catálogo — contracapa",
+    "gal.capEnCatalog": "Catálogo em inglês 2026"
   };
 })();

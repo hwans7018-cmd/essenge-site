@@ -149,7 +149,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. 保留所有权利。",
     "footer.note": "品牌与产品信息网站。销售情况与包装因市场而异。",
-    "footer.contact": "产品安全联系方式"
+    "footer.contact": "产品安全联系方式",
+
+    /* film & gallery */
+    "nav.film": "影片",
+    "nav.gallery": "图库",
+    "film.eyebrow": "沙龙影片",
+    "film.title": "用效果说话。",
+    "film.desc": "在沙龙拍摄的三段短片：全头涂抹过程、直发与烫发效果，以及韩文与中文字幕版本。",
+    "film.badge": "蛋白丝滑顺发膜 NON-WASH S1 · 150ml · 免冲洗",
+    "film1.t": "模特影片 — 双模特",
+    "film1.d": "英韩双语字幕，从湿发到完成。",
+    "film2.t": "直发与烫发",
+    "film2.d": "同一款护理，两种质感：顺直与弹性卷发，都免冲洗。",
+    "film3.t": "韩语 · 中文",
+    "film3.d": "为中文地区沙龙准备的同款用法，中韩双语字幕。",
+    "film.note": "沙龙实拍原片，效果因发质与多孔性而异。",
+    "brandfilm.eyebrow": "品牌影片",
+    "brandfilm.title": "一分钟，看懂 ESSENGE。",
+    "brandfilm.desc": "配音版企业影片：ESSENGE 的起点、我们生产的产品与出口市场。",
+    "brandfilm.note": "韩语配音。",
+    "gal.eyebrow": "详情页 · 原图",
+    "gal.title": "每一页，都看原图。",
+    "gal.desc": "韩文、英文、中文产品详情页，经典沙龙详情页，以及品牌与画册原图 —— 已放大并锐化，可按原始尺寸查看。",
+    "gal.tab1": "S1 详情页",
+    "gal.tab2": "经典详情页",
+    "gal.tab3": "品牌与画册",
+    "gal.open": "查看大图",
+    "gal.close": "关闭",
+    "gal.note": "点击任意页面即可按原始尺寸查看。详情页以其原始语言显示。",
+    "gal.capProduct": "产品视觉图",
+    "gal.capCatalog": "印刷画册",
+    "gal.capPoster": "海报",
+    "gal.capBack": "画册 — 封底",
+    "gal.capEnCatalog": "英文画册 2026"
   };
 
   window.I18N.zhTW = {
@@ -299,7 +332,40 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. 版權所有。",
     "footer.note": "品牌與產品資訊網站。銷售情況與包裝因市場而異。",
-    "footer.contact": "產品安全聯絡方式"
+    "footer.contact": "產品安全聯絡方式",
+
+    /* film & gallery */
+    "nav.film": "影片",
+    "nav.gallery": "圖庫",
+    "film.eyebrow": "沙龍影片",
+    "film.title": "用效果說話。",
+    "film.desc": "在沙龍拍攝的三段短片：全頭塗抹過程、直髮與燙髮效果，以及韓文與中文字幕版本。",
+    "film.badge": "蛋白絲滑順髮膜 NON-WASH S1 · 150ml · 免沖洗",
+    "film1.t": "模特影片 — 雙模特",
+    "film1.d": "英韓雙語字幕，從濕髮到完成。",
+    "film2.t": "直髮與燙髮",
+    "film2.d": "同一款護理，兩種質感：順直與彈性捲髮，都免沖洗。",
+    "film3.t": "韓語 · 中文",
+    "film3.d": "為中文地區沙龍準備的同款用法，中韓雙語字幕。",
+    "film.note": "沙龍實拍原片，效果因髮質與多孔性而異。",
+    "brandfilm.eyebrow": "品牌影片",
+    "brandfilm.title": "一分鐘，看懂 ESSENGE。",
+    "brandfilm.desc": "配音版企業影片：ESSENGE 的起點、我們生產的產品與出口市場。",
+    "brandfilm.note": "韓語配音。",
+    "gal.eyebrow": "詳情頁 · 原圖",
+    "gal.title": "每一頁，都看原圖。",
+    "gal.desc": "韓文、英文、中文產品詳情頁，經典沙龍詳情頁，以及品牌與畫冊原圖 —— 已放大並銳化，可按原始尺寸查看。",
+    "gal.tab1": "S1 詳情頁",
+    "gal.tab2": "經典詳情頁",
+    "gal.tab3": "品牌與畫冊",
+    "gal.open": "查看大圖",
+    "gal.close": "關閉",
+    "gal.note": "點擊任意頁面即可按原始尺寸查看。詳情頁以其原始語言顯示。",
+    "gal.capProduct": "產品視覺圖",
+    "gal.capCatalog": "印刷畫冊",
+    "gal.capPoster": "海報",
+    "gal.capBack": "畫冊 — 封底",
+    "gal.capEnCatalog": "英文畫冊 2026"
   };
 
   window.I18N.ja = {
@@ -449,6 +515,39 @@
 
     "footer.rights": "© 2026 ESSENGE PROFESSIONAL CO., LTD. All rights reserved.",
     "footer.note": "ブランド・製品情報サイトです。販売状況やパッケージは市場によって異なります。",
-    "footer.contact": "製品安全の連絡先"
+    "footer.contact": "製品安全の連絡先",
+
+    /* film & gallery */
+    "nav.film": "フィルム",
+    "nav.gallery": "ギャラリー",
+    "film.eyebrow": "サロンフィルム",
+    "film.title": "結果でご覧ください。",
+    "film.desc": "サロンで撮影した3本の短編映像です。全体への塗布、ストレートとパーマの仕上がり、韓国語・中国語字幕版を収録しています。",
+    "film.badge": "プロテインシルクマスク NON-WASH S1 ・150ml・洗い流し不要",
+    "film1.t": "モデルフィルム — モデル2名",
+    "film1.d": "英語・韓国語字幕で、濡れた髪から仕上げまで。",
+    "film2.t": "ストレートとパーマ",
+    "film2.d": "1本のトリートメントで、ストレートとパーマの2つの質感を。",
+    "film3.t": "韓国語・中国語",
+    "film3.d": "中国語圏のサロン向け、韓中二言語字幕版。",
+    "film.note": "サロンでの撮影原画です。効果は髪の状態や多孔性により異なります。",
+    "brandfilm.eyebrow": "ブランドフィルム",
+    "brandfilm.title": "1分でわかる ESSENGE。",
+    "brandfilm.desc": "ナレーション付きの会社紹介映像。ESSENGEの成り立ち、製品、輸出市場を紹介します。",
+    "brandfilm.note": "韓国語ナレーション。",
+    "gal.eyebrow": "詳細ページ・オリジナル",
+    "gal.title": "すべてのページを原画で。",
+    "gal.desc": "韓国語・英語・中国語の商品詳細ページ、クラシックなサロン詳細ページ、そしてブランド・カタログの原画まで。拡大・シャープ化して原寸でご覧いただけます。",
+    "gal.tab1": "S1 詳細ページ",
+    "gal.tab2": "クラシック詳細",
+    "gal.tab3": "ブランド・カタログ",
+    "gal.open": "拡大表示",
+    "gal.close": "閉じる",
+    "gal.note": "ページをタップすると原寸で開きます。詳細ページは制作時の言語のまま表示されます。",
+    "gal.capProduct": "商品ビジュアル",
+    "gal.capCatalog": "印刷カタログ",
+    "gal.capPoster": "ポスター",
+    "gal.capBack": "カタログ — 裏表紙",
+    "gal.capEnCatalog": "英語カタログ 2026"
   };
 })();

@@ -10,9 +10,10 @@
 <meta property="og:title" content="ESSENGE PROFESSIONAL — Salon Protein Silk Mask S1">
 <meta property="og:description" content="Salon silk, in three seconds. Korean professional hair care, exported to China, the United States and Southeast Asia.">
 <meta property="og:image" content="assets/og-image.jpg">
-<link rel="icon" href="assets/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="stylesheet" href="styles.css?v=20261216c">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="512x512">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=20261216d">
 <link rel="preload" href="assets/product-cutout.png" as="image">
 </head>
 <body>
@@ -20,11 +21,14 @@
 
 <header class="site-header" id="top">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="ESSENGE PROFESSIONAL">
-      <img class="brand-logo" src="assets/logo.png" alt="ESSENGE PROFESSIONAL" width="836" height="300">
+    <a class="brand" href="#top" id="brandHome" aria-label="ESSENGE PROFESSIONAL — back to top">
+      <img class="brand-star" src="assets/star.png" alt="" width="34" height="20">
+      <span class="brand-word">ESSENGE<span class="brand-sub">Professional</span></span>
     </a>
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#product" data-i18n="nav.product">Product</a>
+      <a href="#films" data-i18n="nav.film">Film</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
       <a href="#ingredients" data-i18n="nav.ingredients">Ingredients</a>
       <a href="#proof" data-i18n="nav.proof">Results</a>
       <a href="#b2b" data-i18n="nav.b2b">Export &amp; B2B</a>
@@ -64,6 +68,87 @@
         <img src="assets/product-cutout.png" alt="ESSENGE Protein Silk Mask NON-WASH S1 150 ml" width="587" height="1200">
         <span class="hero-ring" aria-hidden="true"></span>
       </div>
+    </div>
+  </section>
+
+  <section class="section films" id="films">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="film.eyebrow">SALON FILM</p>
+        <h2 data-i18n="film.title">Watch the result, not the claim.</h2>
+        <p class="lead" data-i18n="film.desc">Three short films shot in the salon.</p>
+      </div>
+      <div class="film-intro reveal">
+        <img class="film-star" src="assets/star.png" alt="" width="48" height="28">
+        <p class="film-badge" data-i18n="film.badge">Protein Silk Mask NON-WASH S1 · 150 ml · No rinse</p>
+        <a class="film-cta" href="#product" data-i18n="hero.cta1">Explore S1</a>
+      </div>
+      <ul class="film-grid">
+        <li class="film-card reveal">
+          <div class="film-frame">
+            <video controls playsinline preload="metadata" poster="assets/media/film-model.jpg" width="720" height="1280">
+              <source src="assets/media/film-model.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="film-meta">
+            <h3 data-i18n="film1.t">Model film — two models</h3>
+            <p data-i18n="film1.d">English and Korean captions.</p>
+          </div>
+        </li>
+        <li class="film-card reveal">
+          <div class="film-frame">
+            <video controls playsinline preload="metadata" poster="assets/media/film-hair.jpg" width="720" height="1280">
+              <source src="assets/media/film-hair.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="film-meta">
+            <h3 data-i18n="film2.t">Straight &amp; permed hair</h3>
+            <p data-i18n="film2.d">One treatment, two textures.</p>
+          </div>
+        </li>
+        <li class="film-card reveal">
+          <div class="film-frame">
+            <video controls playsinline preload="metadata" poster="assets/media/film-zhko.jpg" width="720" height="1280">
+              <source src="assets/media/film-zhko.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="film-meta">
+            <h3 data-i18n="film3.t">Korean &amp; Chinese</h3>
+            <p data-i18n="film3.d">The same routine, bilingual captions.</p>
+          </div>
+        </li>
+      </ul>
+      <p class="note reveal" data-i18n="film.note">Unedited salon footage.</p>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="gal.eyebrow">DETAIL PAGES · ORIGINALS</p>
+        <h2 data-i18n="gal.title">Every page, every visual.</h2>
+        <p class="lead" data-i18n="gal.desc">Product detail pages in Korean, English and Chinese, the classic salon detail page, and the original brand and catalog visuals.</p>
+      </div>
+      <div class="gal-tabs reveal" id="galTabs" role="tablist" aria-label="Gallery"></div>
+      <div class="gal-sets" id="galSets"></div>
+      <div class="gal-grid" id="galGrid"></div>
+      <p class="note reveal" data-i18n="gal.note">Tap any page to open it full size.</p>
+    </div>
+  </section>
+
+  <section class="section brandfilm" id="brandfilm">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="brandfilm.eyebrow">BRAND FILM</p>
+        <h2 data-i18n="brandfilm.title">The ESSENGE story, in one minute.</h2>
+        <p class="lead" data-i18n="brandfilm.desc">The narrated company film.</p>
+      </div>
+      <figure class="bf-frame reveal">
+        <video controls playsinline preload="none" poster="assets/media/brand-film.jpg" width="1920" height="1080">
+          <source src="assets/media/brand-film.mp4" type="video/mp4">
+        </video>
+        <figcaption class="note" data-i18n="brandfilm.note">Korean narration.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -274,7 +359,10 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <img class="footer-logo" src="assets/logo.png" alt="ESSENGE PROFESSIONAL" width="836" height="300" loading="lazy">
+    <a class="footer-brand" href="#top" aria-label="ESSENGE PROFESSIONAL — back to top">
+      <img class="footer-mark" src="assets/star-arc-light.png" alt="ESSENGE Professional" width="144" height="71" loading="lazy">
+      <span class="footer-word">ESSENGE<span>Professional</span></span>
+    </a>
     <p class="footer-rights" data-i18n="footer.rights">© 2026 ESSENGE PROFESSIONAL CO., LTD. All rights reserved.</p>
     <p class="footer-note" data-i18n="footer.note">Brand and product information site. Availability and packaging vary by market.</p>
     <p class="footer-links">
@@ -287,10 +375,22 @@
   </div>
 </footer>
 
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lb-backdrop" data-lb-close></div>
+  <button class="lb-close" type="button" data-lb-close aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Previous">&#8249;</button>
+  <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Next">&#8250;</button>
+  <div class="lb-stage">
+    <div class="lb-scroll" id="lbScroll"><img id="lbImg" src="" alt=""></div>
+    <div class="lb-bar"><span class="lb-cap" id="lbCap"></span><span class="lb-count" id="lbCount"></span></div>
+  </div>
+</div>
+
 <div class="lang-modal" id="langModal" hidden>
   <div class="lang-modal-backdrop" data-close-modal></div>
   <div class="lang-modal-panel" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
     <button class="lang-modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+    <img class="modal-star" src="assets/star.png" alt="" width="104" height="60">
     <p class="lang-modal-eyebrow">ESSENGE PROFESSIONAL</p>
     <h2 class="lang-modal-title" id="langModalTitle">Select your language</h2>
     <p class="lang-modal-sub">언어를 선택하세요 · 请选择语言 · 請選擇語言 · 言語を選択 · เลือกภาษา · Chọn ngôn ngữ · Pilih bahasa · Selecciona tu idioma · Escolha seu idioma</p>
@@ -299,9 +399,9 @@
   </div>
 </div>
 
-<script src="i18n.js?v=20261216c"></script>
-<script src="i18n-2.js?v=20261216c"></script>
-<script src="i18n-3.js?v=20261216c"></script>
-<script src="app.js?v=20261216c"></script>
+<script src="i18n.js?v=20261216d"></script>
+<script src="i18n-2.js?v=20261216d"></script>
+<script src="i18n-3.js?v=20261216d"></script>
+<script src="app.js?v=20261216d"></script>
 </body>
 </html>

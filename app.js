@@ -32,6 +32,61 @@
     { name: "Naver Blog",                     ico: "✎",  roleKey: "ctype.blog",     descKey: "ch10d", url: "https://blog.naver.com/hwans77" }
   ];
 
+  /* Gallery — detail pages, classic pages, brand & catalog visuals.
+     thumb/full live under assets/gallery/{thumb,full}/<key>.webp */
+  var GALLERY = {
+    detail: [
+      { id: "ko", label: "한국어", items: [
+        { f: "detail-ko-1", lang: "KR", cap: "한 번 바르면 부드럽고 빛나는 머릿결" },
+        { f: "detail-ko-2", lang: "KR", cap: "한 번에 매끈하게 빗어내지 마세요" },
+        { f: "detail-ko-3", lang: "KR", cap: "한 번에 매끈하게, 노워시 헤어케어" }
+      ] },
+      { id: "en", label: "English", items: [
+        { f: "detail-en-1", lang: "EN", cap: "Smooth & Radiant Hair in One Touch" },
+        { f: "detail-en-2", lang: "EN", cap: "Instant Silky Smoothness — No Rinse" },
+        { f: "detail-en-3", lang: "EN", cap: "Smooth in One Touch — Leave-in Care" }
+      ] },
+      { id: "zh", label: "中文", items: [
+        { f: "detail-zh-1", lang: "ZH", cap: "一抹顺滑，无需冲洗" },
+        { f: "detail-zh-2", lang: "ZH", cap: "蛋白丝滑顺发膜 — 使用前后" },
+        { f: "detail-zh-3", lang: "ZH", cap: "一抹顺滑，焕亮秀发" }
+      ] }
+    ],
+    classic: [
+      { f: "classic-1", lang: "KR", cap: "Perfect Hair Styling — 제품 연출" },
+      { f: "classic-2", lang: "KR", cap: "알로에 · 구기자 · 산수유 원물 연출" },
+      { f: "classic-3", lang: "KR", cap: "4가지 천연 생약 추출물과 글리세린" },
+      { f: "classic-4", lang: "KR", cap: "사용 전 · 사용 후" },
+      { f: "classic-full", lang: "KR", cap: "에센지 프로테인 실크 마스크 상세페이지 — 원본 전체" }
+    ],
+    brand: [
+      { f: "brand-1", capKey: "gal.capProduct" },
+      { f: "brand-2", capKey: "gal.capProduct" },
+      { f: "brand-3", capKey: "gal.capProduct" },
+      { f: "brand-4", capKey: "gal.capProduct" },
+      { f: "brand-5", capKey: "gal.capProduct" },
+      { f: "print-1", lang: "KR", capKey: "gal.capCatalog" },
+      { f: "print-2", lang: "KR", capKey: "gal.capCatalog" },
+      { f: "print-3", lang: "KR", capKey: "gal.capPoster" },
+      { f: "print-4", lang: "KR", capKey: "gal.capPoster" },
+      { f: "print-5", lang: "KR", capKey: "gal.capCatalog" },
+      { f: "print-6", lang: "KR", capKey: "gal.capBack" },
+      { f: "print-en-1", lang: "EN", capKey: "gal.capEnCatalog" },
+      { f: "print-en-2", lang: "EN", capKey: "gal.capEnCatalog" },
+      { f: "print-en-3", lang: "EN", capKey: "gal.capEnCatalog" },
+      { f: "print-en-4", lang: "EN", capKey: "gal.capEnCatalog" },
+      { f: "print-en-5", lang: "EN", capKey: "gal.capEnCatalog" }
+    ]
+  };
+
+  var TABS = [
+    { id: "detail", key: "gal.tab1" },
+    { id: "classic", key: "gal.tab2" },
+    { id: "brand", key: "gal.tab3" }
+  ];
+
+  var galState = { tab: "detail", set: null, items: [], dict: null, idx: 0 };
+
   var STORAGE_KEY = "essenge.lang";
 
   function t(dict, key) {
@@ -124,10 +179,171 @@
     });
 
     buildChannels(lang);
+    buildGallery(lang);
 
     if (persist !== false) {
       try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
     }
+  }
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function defaultSet(lang) {
+    if (lang === "ko") return "ko";
+    if (lang === "zhCN" || lang === "zhTW") return "zh";
+    return "en";
+  }
+
+  function galleryItems() {
+    if (galState.tab === "detail") {
+      var set = GALLERY.detail.filter(function (s) { return s.id === galState.set; })[0] || GALLERY.detail[0];
+      return set.items;
+    }
+    return GALLERY[galState.tab] || [];
+  }
+
+  function buildGallery(lang) {
+    var tabsEl = document.getElementById("galTabs");
+    var setsEl = document.getElementById("galSets");
+    var grid = document.getElementById("galGrid");
+    if (!tabsEl || !grid) return;
+    var dict = window.I18N[lang] || window.I18N.en;
+    galState.dict = dict;
+    if (!galState.set) galState.set = defaultSet(lang);
+
+    tabsEl.innerHTML = "";
+    TABS.forEach(function (tb) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "gal-tab";
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", galState.tab === tb.id ? "true" : "false");
+      b.textContent = t(dict, tb.key);
+      b.addEventListener("click", function () {
+        galState.tab = tb.id;
+        buildGallery(document.body.getAttribute("data-lang") || "en");
+      });
+      tabsEl.appendChild(b);
+    });
+
+    setsEl.innerHTML = "";
+    if (galState.tab === "detail") {
+      setsEl.hidden = false;
+      GALLERY.detail.forEach(function (s) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "gal-set";
+        b.textContent = s.label;
+        b.setAttribute("aria-pressed", galState.set === s.id ? "true" : "false");
+        b.addEventListener("click", function () {
+          galState.set = s.id;
+          buildGallery(document.body.getAttribute("data-lang") || "en");
+        });
+        setsEl.appendChild(b);
+      });
+    } else {
+      setsEl.hidden = true;
+    }
+
+    var items = galleryItems();
+    galState.items = items;
+    grid.innerHTML = "";
+    items.forEach(function (it, i) {
+      var cap = it.capKey ? t(dict, it.capKey) : it.cap;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "gal-item";
+      b.setAttribute("aria-label", t(dict, "gal.open") + ": " + cap);
+      b.innerHTML =
+        '<span class="gal-thumb"><img src="assets/gallery/thumb/' + it.f + '.webp" alt="' + esc(cap) + '" loading="lazy" width="560" height="746">' +
+        (it.lang ? '<span class="gal-lang">' + it.lang + "</span>" : "") +
+        '<span class="gal-view">' + t(dict, "gal.open") + "</span></span>" +
+        '<span class="gal-cap">' + esc(cap) + "</span>";
+      b.addEventListener("click", function () { openLightbox(i); });
+      grid.appendChild(b);
+    });
+  }
+
+  function lbEls() {
+    return {
+      box: document.getElementById("lightbox"),
+      img: document.getElementById("lbImg"),
+      cap: document.getElementById("lbCap"),
+      count: document.getElementById("lbCount"),
+      scroll: document.getElementById("lbScroll"),
+      prev: document.getElementById("lbPrev"),
+      next: document.getElementById("lbNext")
+    };
+  }
+
+  function showLightbox() {
+    var e = lbEls();
+    var it = galState.items[galState.idx];
+    if (!e.box || !it) return;
+    var dict = galState.dict || window.I18N.en;
+    var cap = it.capKey ? t(dict, it.capKey) : it.cap;
+    e.img.src = "assets/gallery/full/" + it.f + ".webp";
+    e.img.alt = cap;
+    e.cap.textContent = cap;
+    e.count.textContent = (galState.idx + 1) + " / " + galState.items.length;
+    if (e.scroll) e.scroll.scrollTop = 0;
+    var multi = galState.items.length > 1;
+    if (e.prev) e.prev.hidden = !multi;
+    if (e.next) e.next.hidden = !multi;
+  }
+
+  function openLightbox(i) {
+    var e = lbEls();
+    if (!e.box) return;
+    galState.idx = i;
+    showLightbox();
+    e.box.hidden = false;
+    document.body.classList.add("lb-open");
+  }
+
+  function closeLightbox() {
+    var e = lbEls();
+    if (!e.box) return;
+    e.box.hidden = true;
+    document.body.classList.remove("lb-open");
+    if (e.img) e.img.src = "";
+  }
+
+  function stepLightbox(d) {
+    if (!galState.items.length) return;
+    galState.idx = (galState.idx + d + galState.items.length) % galState.items.length;
+    showLightbox();
+  }
+
+  function initLightbox() {
+    var e = lbEls();
+    if (!e.box) return;
+    e.box.querySelectorAll("[data-lb-close]").forEach(function (el) {
+      el.addEventListener("click", closeLightbox);
+    });
+    if (e.prev) e.prev.addEventListener("click", function () { stepLightbox(-1); });
+    if (e.next) e.next.addEventListener("click", function () { stepLightbox(1); });
+    document.addEventListener("keydown", function (ev) {
+      if (e.box.hidden) return;
+      if (ev.key === "Escape") closeLightbox();
+      else if (ev.key === "ArrowLeft") stepLightbox(-1);
+      else if (ev.key === "ArrowRight") stepLightbox(1);
+    });
+  }
+
+  function initBrand() {
+    document.querySelectorAll(".brand, .footer-brand").forEach(function (a) {
+      a.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (window.history && history.replaceState) {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+        closeWelcome(true);
+      });
+    });
   }
 
   function initNav() {
@@ -217,6 +433,8 @@
   function boot() {
     buildLangBar();
     initNav();
+    initBrand();
+    initLightbox();
     initReveal();
     var firstVisit = !hasSavedLang();
     setLang(guessLang(), !firstVisit);
