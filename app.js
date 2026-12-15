@@ -91,10 +91,45 @@
         { f: "detail-en-2", lang: "EN", cap: "Instant Silky Smoothness — No Rinse" },
         { f: "detail-en-3", lang: "EN", cap: "Smooth in One Touch — Leave-in Care" }
       ] },
-      { id: "zh", label: "中文", items: [
+      { id: "zhCN", label: "简体中文", items: [
         { f: "detail-zh-1", lang: "ZH", cap: "一抹顺滑，无需冲洗" },
         { f: "detail-zh-2", lang: "ZH", cap: "蛋白丝滑顺发膜 — 使用前后" },
         { f: "detail-zh-3", lang: "ZH", cap: "一抹顺滑，焕亮秀发" }
+      ] },
+      { id: "zhTW", label: "繁體中文", items: [
+        { f: "detail-zhTW-1", lang: "TW", cap: "一抹柔順，綻放光澤" },
+        { f: "detail-zhTW-2", lang: "TW", cap: "瞬間絲滑柔順，免沖洗" },
+        { f: "detail-zhTW-3", lang: "TW", cap: "一抹柔順，免沖洗護髮" }
+      ] },
+      { id: "ja", label: "日本語", items: [
+        { f: "detail-ja-1", lang: "JP", cap: "ひと塗りで、なめらか艶髪" },
+        { f: "detail-ja-2", lang: "JP", cap: "瞬時に、シルクのなめらかさ" },
+        { f: "detail-ja-3", lang: "JP", cap: "ひと塗りでなめらか、洗い流し不要" }
+      ] },
+      { id: "th", label: "ภาษาไทย", items: [
+        { f: "detail-th-1", lang: "TH", cap: "ผมเรียบลื่น เปล่งประกายในหนึ่งสัมผัส" },
+        { f: "detail-th-2", lang: "TH", cap: "เรียบลื่นดุจไหมในทันที ไม่ต้องสระ" },
+        { f: "detail-th-3", lang: "TH", cap: "เรียบเนียนในสัมผัสเดียว ดูแลผมไม่ต้องสระ" }
+      ] },
+      { id: "vi", label: "Tiếng Việt", items: [
+        { f: "detail-vi-1", lang: "VI", cap: "Mượt mà & rạng rỡ chỉ một lần chạm" },
+        { f: "detail-vi-2", lang: "VI", cap: "Mượt như lụa tức thì, không cần xả" },
+        { f: "detail-vi-3", lang: "VI", cap: "Mượt ngay một lần chạm, dưỡng tóc không xả" }
+      ] },
+      { id: "ms", label: "Bahasa Melayu", items: [
+        { f: "detail-ms-1", lang: "MS", cap: "Licin & bersinar dengan satu sentuhan" },
+        { f: "detail-ms-2", lang: "MS", cap: "Kelembutan sut segera, tanpa bilas" },
+        { f: "detail-ms-3", lang: "MS", cap: "Licin satu sentuhan, penjagaan tanpa bilas" }
+      ] },
+      { id: "es", label: "Español", items: [
+        { f: "detail-es-1", lang: "ES", cap: "Suave y radiante en un solo toque" },
+        { f: "detail-es-2", lang: "ES", cap: "Suavidad sedosa al instante, sin enjuague" },
+        { f: "detail-es-3", lang: "ES", cap: "Suave en un solo toque, cuidado sin enjuague" }
+      ] },
+      { id: "pt", label: "Português", items: [
+        { f: "detail-pt-1", lang: "PT", cap: "Macio e radiante em um só toque" },
+        { f: "detail-pt-2", lang: "PT", cap: "Maciez sedosa instantânea, sem enxágue" },
+        { f: "detail-pt-3", lang: "PT", cap: "Macio em um só toque, cuidado sem enxágue" }
       ] }
     ],
     classic: [
@@ -282,10 +317,10 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  /* Every site language has its own S1 detail-page set — pick the exact match. */
+  var DETAIL_SETS = ["ko", "en", "zhCN", "zhTW", "ja", "th", "vi", "ms", "es", "pt"];
   function defaultSet(lang) {
-    if (lang === "ko") return "ko";
-    if (lang === "zhCN" || lang === "zhTW") return "zh";
-    return "en";
+    return DETAIL_SETS.indexOf(lang) >= 0 ? lang : "en";
   }
 
   function galleryItems() {
