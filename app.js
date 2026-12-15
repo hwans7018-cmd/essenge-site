@@ -171,7 +171,10 @@
     var modal = document.getElementById("langModal");
     var grid = document.getElementById("langModalGrid");
     if (!modal || !grid) return;
-    if (show === undefined) show = !hasSavedLang();
+    if (show === undefined) {
+      var forced = /[?&]welcome=1/.test(window.location.search);
+      show = forced || !hasSavedLang();
+    }
     if (!show) return;
 
     LANGUAGES.forEach(function (l) {
