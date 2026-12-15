@@ -37,9 +37,9 @@
       "chn.d.gmarket": "Gmarket, Korea's online marketplace — link coming soon.",
       "chn.d.shopee": "Official Shopee store.",
       "chn.d.instagram": "Official Instagram — link coming soon.",
-      "chn.d.gumroad": "Digital products and studio resources."
+      "chn.d.gumroad": "Digital products and studio resources.",
       "b2b.c3t": "Shopee — eight countries",
-      "b2b.c3d": "Official Shopee stores in Singapore, Taiwan, Malaysia, Thailand, Vietnam, the Philippines, Mexico and Brazil. See the Channels section.",
+      "b2b.c3d": "Official Shopee stores in Singapore, Taiwan, Malaysia, Thailand, Vietnam, the Philippines, Mexico and Brazil. See the Channels section."
     },
 
     ko: {
@@ -77,9 +77,9 @@
       "chn.d.gmarket": "지마켓 공식 판매처 — 링크 연결 예정.",
       "chn.d.shopee": "쇼피 공식 스토어.",
       "chn.d.instagram": "공식 인스타그램 — 링크 연결 예정.",
-      "chn.d.gumroad": "디지털 상품과 스튜디오 자료."
+      "chn.d.gumroad": "디지털 상품과 스튜디오 자료.",
       "b2b.c3t": "쇼피 — 8개국",
-      "b2b.c3d": "싱가포르 · 대만 · 말레이시아 · 태국 · 베트남 · 필리핀 · 멕시코 · 브라질 공식 쇼피 스토어입니다. 채널 섹션에서 바로 이동하세요.",
+      "b2b.c3d": "싱가포르 · 대만 · 말레이시아 · 태국 · 베트남 · 필리핀 · 멕시코 · 브라질 공식 쇼피 스토어입니다. 채널 섹션에서 바로 이동하세요."
     },
 
     zhCN: {
@@ -117,9 +117,9 @@
       "chn.d.gmarket": "Gmarket 官方店铺 —— 链接即将上线。",
       "chn.d.shopee": "Shopee 官方店铺。",
       "chn.d.instagram": "官方 Instagram —— 链接即将上线。",
-      "chn.d.gumroad": "数字商品与工作室资料。"
+      "chn.d.gumroad": "数字商品与工作室资料。",
       "b2b.c3t": "Shopee — 八国店铺",
-      "b2b.c3d": "新加坡、台湾、马来西亚、泰国、越南、菲律宾、墨西哥和巴西的 Shopee 官方店铺。请在“购买渠道”中查看。",
+      "b2b.c3d": "新加坡、台湾、马来西亚、泰国、越南、菲律宾、墨西哥和巴西的 Shopee 官方店铺。请在“购买渠道”中查看。"
     },
 
     zhTW: {
@@ -157,9 +157,9 @@
       "chn.d.gmarket": "Gmarket 官方店鋪 —— 連結即將上線。",
       "chn.d.shopee": "Shopee 官方店鋪。",
       "chn.d.instagram": "官方 Instagram —— 連結即將上線。",
-      "chn.d.gumroad": "數位商品與工作室資料。"
+      "chn.d.gumroad": "數位商品與工作室資料。",
       "b2b.c3t": "Shopee — 八國店鋪",
-      "b2b.c3d": "新加坡、台灣、馬來西亞、泰國、越南、菲律賓、墨西哥和巴西的 Shopee 官方店鋪。請在「購買通路」中查看。",
+      "b2b.c3d": "新加坡、台灣、馬來西亞、泰國、越南、菲律賓、墨西哥和巴西的 Shopee 官方店鋪。請在「購買通路」中查看。"
     },
 
     ja: {
@@ -197,9 +197,9 @@
       "chn.d.gmarket": "Gmarket 公式店 —— リンク準備中。",
       "chn.d.shopee": "Shopee 公式ストア。",
       "chn.d.instagram": "公式 Instagram —— リンク準備中。",
-      "chn.d.gumroad": "デジタル商品とスタジオ資料。"
+      "chn.d.gumroad": "デジタル商品とスタジオ資料。",
       "b2b.c3t": "Shopee — 8 か国",
-      "b2b.c3d": "シンガポール、台湾、マレーシア、タイ、ベトナム、フィリピン、メキシコ、ブラジルの Shopee 公式ストア。チャンネルのセクションからご覧ください。",
+      "b2b.c3d": "シンガポール、台湾、マレーシア、タイ、ベトナム、フィリピン、メキシコ、ブラジルの Shopee 公式ストア。チャンネルのセクションからご覧ください。"
     },
 
     th: {
@@ -237,9 +237,9 @@
       "chn.d.gmarket": "Gmarket ร้านอย่างเป็นทางการ — เร็ว ๆ นี้",
       "chn.d.shopee": "ร้าน Shopee อย่างเป็นทางการ",
       "chn.d.instagram": "Instagram อย่างเป็นทางการ — เร็ว ๆ นี้",
-      "chn.d.gumroad": "สินค้าดิจิทัลและไฟล์จากสตูดิโอ"
+      "chn.d.gumroad": "สินค้าดิจิทัลและไฟล์จากสตูดิโอ",
       "b2b.c3t": "Shopee — 8 ประเทศ",
-      "b2b.c3d": "ร้าน Shopee อย่างเป็นทางการในสิงคโปร์ ไต้หวัน มาเลเซีย ไทย เวียดนาม ฟิลิปปินส์ เม็กซิโก และบราซิล ดูได้ที่ส่วนช่องทางจำหน่าย",
+      "b2b.c3d": "ร้าน Shopee อย่างเป็นทางการในสิงคโปร์ ไต้หวัน มาเลเซีย ไทย เวียดนาม ฟิลิปปินส์ เม็กซิโก และบราซิล ดูได้ที่ส่วนช่องทางจำหน่าย"
     },
 
     vi: {
@@ -277,9 +277,9 @@
       "chn.d.gmarket": "Gmarket, cửa hàng chính thức — sắp có liên kết.",
       "chn.d.shopee": "Cửa hàng Shopee chính thức.",
       "chn.d.instagram": "Instagram chính thức — sắp có liên kết.",
-      "chn.d.gumroad": "Sản phẩm số và tài liệu studio."
+      "chn.d.gumroad": "Sản phẩm số và tài liệu studio.",
       "b2b.c3t": "Shopee — tám quốc gia",
-      "b2b.c3d": "Cửa hàng Shopee chính thức tại Singapore, Đài Loan, Malaysia, Thái Lan, Việt Nam, Philippines, Mexico và Brazil. Xem mục Kênh.",
+      "b2b.c3d": "Cửa hàng Shopee chính thức tại Singapore, Đài Loan, Malaysia, Thái Lan, Việt Nam, Philippines, Mexico và Brazil. Xem mục Kênh."
     },
 
     ms: {
@@ -317,9 +317,9 @@
       "chn.d.gmarket": "Gmarket, kedai rasmi — pautan akan datang.",
       "chn.d.shopee": "Kedai Shopee rasmi.",
       "chn.d.instagram": "Instagram rasmi — pautan akan datang.",
-      "chn.d.gumroad": "Produk digital dan bahan studio."
+      "chn.d.gumroad": "Produk digital dan bahan studio.",
       "b2b.c3t": "Shopee — lapan negara",
-      "b2b.c3d": "Kedai Shopee rasmi di Singapura, Taiwan, Malaysia, Thailand, Vietnam, Filipina, Mexico dan Brazil. Lihat bahagian Saluran.",
+      "b2b.c3d": "Kedai Shopee rasmi di Singapura, Taiwan, Malaysia, Thailand, Vietnam, Filipina, Mexico dan Brazil. Lihat bahagian Saluran."
     },
 
     es: {
@@ -357,9 +357,9 @@
       "chn.d.gmarket": "Gmarket, tienda oficial — enlace próximamente.",
       "chn.d.shopee": "Tienda oficial de Shopee.",
       "chn.d.instagram": "Instagram oficial — enlace próximamente.",
-      "chn.d.gumroad": "Productos digitales y recursos del estudio."
+      "chn.d.gumroad": "Productos digitales y recursos del estudio.",
       "b2b.c3t": "Shopee — ocho países",
-      "b2b.c3d": "Tiendas oficiales de Shopee en Singapur, Taiwán, Malasia, Tailandia, Vietnam, Filipinas, México y Brasil. Vea la sección de canales.",
+      "b2b.c3d": "Tiendas oficiales de Shopee en Singapur, Taiwán, Malasia, Tailandia, Vietnam, Filipinas, México y Brasil. Vea la sección de canales."
     },
 
     pt: {
@@ -397,9 +397,9 @@
       "chn.d.gmarket": "Gmarket, loja oficial — link em breve.",
       "chn.d.shopee": "Loja oficial da Shopee.",
       "chn.d.instagram": "Instagram oficial — link em breve.",
-      "chn.d.gumroad": "Produtos digitais e materiais do estúdio."
+      "chn.d.gumroad": "Produtos digitais e materiais do estúdio.",
       "b2b.c3t": "Shopee — oito países",
-      "b2b.c3d": "Lojas oficiais da Shopee em Singapura, Taiwan, Malásia, Tailândia, Vietnã, Filipinas, México e Brasil. Veja a seção de canais.",
+      "b2b.c3d": "Lojas oficiais da Shopee em Singapura, Taiwan, Malásia, Tailândia, Vietnã, Filipinas, México e Brasil. Veja a seção de canais."
     }
   };
 })();
