@@ -66,7 +66,7 @@
       b.className = "lang-btn";
       b.dataset.lang = l.code;
       b.setAttribute("aria-pressed", "false");
-      b.innerHTML = '<span class="flag"><img src="' + l.flagImg + '" alt="" width="22" height="15" loading="lazy"></span>" +
+      b.innerHTML = '<span class="flag"><img src="' + l.flagImg + '" alt="" width="22" height="15" loading="lazy"></span>' +
                     '<span class="native">' + l.native + "</span>" +
                     '<span class="code">' + l.label + "</span>";
       b.addEventListener("click", function () { setLang(l.code); closeWelcome(true); });
@@ -180,7 +180,7 @@
       b.type = "button";
       b.className = "lang-card";
       b.dataset.lang = l.code;
-      b.innerHTML = '<span class="flag"><img src="' + l.flagImg + '" alt="" width="22" height="15" loading="lazy"></span>" +
+      b.innerHTML = '<span class="flag"><img src="' + l.flagImg + '" alt="" width="22" height="15" loading="lazy"></span>' +
                     '<span class="native">' + l.native + "</span>" +
                     '<span class="code">' + l.label + "</span>";
       b.addEventListener("click", function () {
