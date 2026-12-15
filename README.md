@@ -24,6 +24,19 @@ Append an entry to the `CHANNELS` array in `app.js` with `name`, `ico`, `roleKey
 and `url` (`null` renders a card without a link), then add `descKey` to every language in the
 `i18n` files.
 
+## Language behaviour
+
+- The language picked by a visitor is stored in `localStorage` (`essenge.lang`).
+- On a first visit (nothing stored) the welcome selector opens automatically.
+- `?welcome=1` re-opens the selector at any time, e.g. `<site>/?welcome=1`.
+- Local CSS/JS URLs carry a `?v=` stamp — bump it in `index.html` when a file changes, so that
+  returning visitors are not served a cached copy.
+
+## Flags
+
+Flags in `assets/flags/` are small PNGs (flagcdn, w80) kept locally: Windows has no flag
+emoji, so emoji would show as "US / KR" letters.
+
 ## Deploy
 
 Push to `main`; GitHub Pages serves the repository root.
