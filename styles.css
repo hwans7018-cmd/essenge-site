@@ -27,7 +27,7 @@ body{
 }
 img{max-width:100%;height:auto;display:block}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.01em;margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.01em;margin:0;word-break:keep-all;overflow-wrap:break-word}
 p{margin:0}
 ul,ol,dl{margin:0;padding:0;list-style:none}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace;letter-spacing:.02em;font-size:.92em}
@@ -54,13 +54,14 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 
 /* ---------- language bar ---------- */
 .langbar{background:var(--ink);border-top:1px solid rgba(255,255,255,.06)}
-.langbar-inner{display:flex;gap:8px;overflow-x:auto;padding:9px 0;scrollbar-width:none;-ms-overflow-style:none}
+.langbar .wrap{width:min(1520px,calc(100% - 24px))}
+.langbar-inner{display:flex;gap:6px;overflow-x:auto;padding:9px 0;scrollbar-width:none;-ms-overflow-style:none}
 .langbar-inner::-webkit-scrollbar{display:none}
 .lang-btn{
-  flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;
-  padding:8px 15px;border-radius:999px;cursor:pointer;
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;
+  padding:7px 12px;border-radius:999px;cursor:pointer;
   background:transparent;border:1px solid rgba(255,255,255,.16);
-  color:rgba(247,243,236,.74);font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;
+  color:rgba(247,243,236,.74);font-family:var(--sans);font-size:.78rem;letter-spacing:.03em;
   transition:background .2s,color .2s,border-color .2s,transform .2s;white-space:nowrap;
 }
 .lang-btn .flag{font-size:1rem;line-height:1}
@@ -78,7 +79,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 .hero-glow{position:absolute;inset:auto -10% -40% 40%;height:70%;background:radial-gradient(50% 50% at 50% 50%,rgba(178,138,82,.22),transparent 70%);pointer-events:none}
 .hero-inner{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,64px);align-items:center}
 .eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
-.hero h1{font-size:clamp(2.1rem,4.6vw,4.1rem);line-height:1.06;letter-spacing:-.02em;max-width:14ch}
+.hero h1{font-size:clamp(2.1rem,4.6vw,4.1rem);line-height:1.14;letter-spacing:-.02em;max-width:15ch;text-wrap:balance}
 .lead{margin-top:22px;color:rgba(247,243,236,.78);font-size:clamp(.98rem,1.1vw,1.08rem);max-width:46ch}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:2px;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s,transform .2s;border:1px solid transparent}
@@ -95,7 +96,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 /* ---------- generic sections ---------- */
 .section{padding:clamp(56px,7vw,104px) 0}
 .section-head{max-width:760px;margin-bottom:clamp(28px,4vw,52px)}
-.section-head h2,.brand h2,.product h2,.company h2,.mocra h2{font-size:clamp(1.6rem,3vw,2.5rem);margin-bottom:16px;max-width:20ch}
+.section-head h2,.brand h2,.product h2,.company h2,.mocra h2{font-size:clamp(1.6rem,3vw,2.5rem);margin-bottom:16px;max-width:22ch;text-wrap:balance}
 .section-head .lead,.brand .lead,.company .lead{color:var(--muted);margin-top:0}
 .note{font-size:.82rem;color:var(--muted);margin-top:26px}
 
