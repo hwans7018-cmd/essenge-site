@@ -60,9 +60,9 @@
       { f: "classic-full", lang: "KR", cap: "에센지 프로테인 실크 마스크 상세페이지 — 원본 전체" }
     ],
     brand: [
-      { f: "brand-1", capKey: "gal.capProduct" },
+      { f: "brand-1", capKey: "ing2n" },
       { f: "brand-2", capKey: "gal.capProduct" },
-      { f: "brand-3", capKey: "gal.capProduct" },
+      { f: "brand-3", capKey: "ing3n" },
       { f: "brand-4", capKey: "gal.capProduct" },
       { f: "brand-5", capKey: "gal.capProduct" },
       { f: "print-1", lang: "KR", capKey: "gal.capCatalog" },
