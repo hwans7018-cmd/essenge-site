@@ -1,0 +1,385 @@
+/* ESSENGE site — channel hub dictionaries (5 tiers: domestic / global / media / digital / partners)
+   Merged over i18n.js · i18n-2.js · i18n-3.js at start-up, so every key here exists in all 10 languages. */
+(function () {
+  window.I18N_CH = {
+    en: {
+      "ch.eyebrow": "WHERE TO BUY · MEDIA · PARTNERS",
+      "ch.title": "Every place you can find ESSENGE",
+      "ch.desc": "Korean stores, global storefronts, the channels we run and the studios we work with — all in one place.",
+
+      "cht.domestic": "Domestic stores",
+      "chd.domestic": "Official Korean storefronts — Coupang, Naver, Auction and Gmarket. Links are being connected.",
+      "cht.global": "Global storefronts",
+      "chd.global": "Buy outside Korea — Amazon US, and Shopee in eight countries. Choose your country.",
+      "cht.media": "Official media & SNS",
+      "chd.media": "The channels we run ourselves — salon films, stories and notes from the chair.",
+      "cht.digital": "Digital & creative business",
+      "chd.digital": "Where our studio takes on design, content and digital product work.",
+      "cht.partner": "Partner & affiliate channels",
+      "chd.partner": "Channels we sponsor and work with.",
+
+      "ch.badge.buy": "BUY HERE",
+      "ch.badge.soon": "Coming soon",
+      "ch.badge.prep": "Opening soon",
+
+      "country.sg": "Singapore",
+      "country.tw": "Taiwan",
+      "country.my": "Malaysia",
+      "country.th": "Thailand",
+      "country.vn": "Vietnam",
+      "country.ph": "Philippines",
+      "country.mx": "Mexico",
+      "country.br": "Brazil",
+
+      "chn.d.coupang": "Coupang brand shop — link coming soon.",
+      "chn.d.naver": "Naver SmartStore and brand store — link coming soon.",
+      "chn.d.auction": "Auction, Korea's online marketplace — link coming soon.",
+      "chn.d.gmarket": "Gmarket, Korea's online marketplace — link coming soon.",
+      "chn.d.shopee": "Official Shopee store.",
+      "chn.d.instagram": "Official Instagram — link coming soon.",
+      "chn.d.gumroad": "Digital products and studio resources."
+    },
+
+    ko: {
+      "ch.eyebrow": "구매처 · 미디어 · 파트너",
+      "ch.title": "에센지를 만날 수 있는 모든 곳",
+      "ch.desc": "국내 판매처부터 해외 8개국 스토어, 우리가 운영하는 채널과 함께하는 스튜디오까지 한눈에 모았습니다.",
+
+      "cht.domestic": "국내 공식 판매 채널",
+      "chd.domestic": "쿠팡 · 네이버 · 옥션 · 지마켓 공식 판매처입니다. 링크를 연결하고 있습니다.",
+      "cht.global": "해외 공식 판매 채널",
+      "chd.global": "해외에서 구입하실 수 있는 곳입니다. 미국 아마존과 쇼피 8개국 스토어에서 국가를 선택하세요.",
+      "cht.media": "공식 미디어 · SNS",
+      "chd.media": "우리가 직접 운영하는 채널입니다.",
+      "cht.digital": "디지털 · 크리에이티브 비즈니스",
+      "chd.digital": "스튜디오가 디자인 · 콘텐츠 · 디지털 상품 작업을 진행하는 플랫폼입니다.",
+      "cht.partner": "협력 · 제휴 채널",
+      "chd.partner": "에센지가 후원하고 함께하는 채널입니다.",
+
+      "ch.badge.buy": "구입처",
+      "ch.badge.soon": "링크 연결 예정",
+      "ch.badge.prep": "오픈 준비 중",
+
+      "country.sg": "싱가포르",
+      "country.tw": "대만",
+      "country.my": "말레이시아",
+      "country.th": "태국",
+      "country.vn": "베트남",
+      "country.ph": "필리핀",
+      "country.mx": "멕시코",
+      "country.br": "브라질",
+
+      "chn.d.coupang": "쿠팡 공식 브랜드샵 — 링크 연결 예정.",
+      "chn.d.naver": "네이버 스마트스토어 · 브랜드스토어 — 링크 연결 예정.",
+      "chn.d.auction": "옥션 공식 판매처 — 링크 연결 예정.",
+      "chn.d.gmarket": "지마켓 공식 판매처 — 링크 연결 예정.",
+      "chn.d.shopee": "쇼피 공식 스토어.",
+      "chn.d.instagram": "공식 인스타그램 — 링크 연결 예정.",
+      "chn.d.gumroad": "디지털 상품과 스튜디오 자료."
+    },
+
+    zhCN: {
+      "ch.eyebrow": "购买渠道 · 媒体 · 合作伙伴",
+      "ch.title": "在哪里可以找到 ESSENGE",
+      "ch.desc": "韩国官方店铺、海外店铺、我们运营的频道以及合作工作室，全部汇集于此。",
+
+      "cht.domestic": "韩国官方销售渠道",
+      "chd.domestic": "韩国官方店铺 —— Coupang、NAVER、Auction、Gmarket。链接正在接入。",
+      "cht.global": "海外官方销售渠道",
+      "chd.global": "海外购买请选择国家 —— 美国亚马逊与 Shopee 八国店铺。",
+      "cht.media": "官方媒体 · SNS",
+      "chd.media": "我们自己运营的频道。",
+      "cht.digital": "数字 · 创意业务",
+      "chd.digital": "我们的工作室承接设计、内容与数字产品业务的平台。",
+      "cht.partner": "合作 · 联盟频道",
+      "chd.partner": "我们赞助与合作的频道。",
+
+      "ch.badge.buy": "购买处",
+      "ch.badge.soon": "链接即将上线",
+      "ch.badge.prep": "即将开业",
+
+      "country.sg": "新加坡",
+      "country.tw": "台湾",
+      "country.my": "马来西亚",
+      "country.th": "泰国",
+      "country.vn": "越南",
+      "country.ph": "菲律宾",
+      "country.mx": "墨西哥",
+      "country.br": "巴西",
+
+      "chn.d.coupang": "Coupang 官方品牌店 —— 链接即将上线。",
+      "chn.d.naver": "NAVER 智能商店 · 品牌店 —— 链接即将上线。",
+      "chn.d.auction": "Auction 官方店铺 —— 链接即将上线。",
+      "chn.d.gmarket": "Gmarket 官方店铺 —— 链接即将上线。",
+      "chn.d.shopee": "Shopee 官方店铺。",
+      "chn.d.instagram": "官方 Instagram —— 链接即将上线。",
+      "chn.d.gumroad": "数字商品与工作室资料。"
+    },
+
+    zhTW: {
+      "ch.eyebrow": "購買通路 · 媒體 · 合作夥伴",
+      "ch.title": "在哪裡可以找到 ESSENGE",
+      "ch.desc": "韓國官方店鋪、海外店鋪、我們經營的頻道以及合作工作室，全部匯集於此。",
+
+      "cht.domestic": "韓國官方銷售通路",
+      "chd.domestic": "韓國官方店鋪 —— Coupang、NAVER、Auction、Gmarket。連結正在接入。",
+      "cht.global": "海外官方銷售通路",
+      "chd.global": "海外購買請選擇國家 —— 美國亞馬遜與 Shopee 八國店鋪。",
+      "cht.media": "官方媒體 · SNS",
+      "chd.media": "我們自己經營的頻道。",
+      "cht.digital": "數位 · 創意業務",
+      "chd.digital": "我們的工作室承接設計、內容與數位產品業務的平台。",
+      "cht.partner": "合作 · 聯盟頻道",
+      "chd.partner": "我們贊助與合作的頻道。",
+
+      "ch.badge.buy": "購買處",
+      "ch.badge.soon": "連結即將上線",
+      "ch.badge.prep": "即將開幕",
+
+      "country.sg": "新加坡",
+      "country.tw": "台灣",
+      "country.my": "馬來西亞",
+      "country.th": "泰國",
+      "country.vn": "越南",
+      "country.ph": "菲律賓",
+      "country.mx": "墨西哥",
+      "country.br": "巴西",
+
+      "chn.d.coupang": "Coupang 官方品牌店 —— 連結即將上線。",
+      "chn.d.naver": "NAVER 智慧商店 · 品牌店 —— 連結即將上線。",
+      "chn.d.auction": "Auction 官方店鋪 —— 連結即將上線。",
+      "chn.d.gmarket": "Gmarket 官方店鋪 —— 連結即將上線。",
+      "chn.d.shopee": "Shopee 官方店鋪。",
+      "chn.d.instagram": "官方 Instagram —— 連結即將上線。",
+      "chn.d.gumroad": "數位商品與工作室資料。"
+    },
+
+    ja: {
+      "ch.eyebrow": "購入先 · メディア · パートナー",
+      "ch.title": "ESSENGE に出会える場所",
+      "ch.desc": "韓国の公式店舗、海外ストア、私たちが運営するチャンネル、提携スタジオをまとめました。",
+
+      "cht.domestic": "韓国公式販売店",
+      "chd.domestic": "韓国の公式店舗 —— Coupang、NAVER、Auction、Gmarket。リンクを準備しています。",
+      "cht.global": "海外公式販売店",
+      "chd.global": "海外でのご購入は国を選んでください —— 米国 Amazon と Shopee 8 か国。",
+      "cht.media": "公式メディア · SNS",
+      "chd.media": "私たちが運営するチャンネルです。",
+      "cht.digital": "デジタル · クリエイティブ事業",
+      "chd.digital": "スタジオがデザイン・コンテンツ・デジタル商品の制作を請け負うプラットフォームです。",
+      "cht.partner": "提携 · アフィリエイトチャンネル",
+      "chd.partner": "私たちが支援し、協働するチャンネルです。",
+
+      "ch.badge.buy": "購入先",
+      "ch.badge.soon": "リンク準備中",
+      "ch.badge.prep": "オープン準備中",
+
+      "country.sg": "シンガポール",
+      "country.tw": "台湾",
+      "country.my": "マレーシア",
+      "country.th": "タイ",
+      "country.vn": "ベトナム",
+      "country.ph": "フィリピン",
+      "country.mx": "メキシコ",
+      "country.br": "ブラジル",
+
+      "chn.d.coupang": "Coupang 公式ブランドショップ —— リンク準備中。",
+      "chn.d.naver": "NAVER スマートストア · ブランドストア —— リンク準備中。",
+      "chn.d.auction": "Auction 公式店 —— リンク準備中。",
+      "chn.d.gmarket": "Gmarket 公式店 —— リンク準備中。",
+      "chn.d.shopee": "Shopee 公式ストア。",
+      "chn.d.instagram": "公式 Instagram —— リンク準備中。",
+      "chn.d.gumroad": "デジタル商品とスタジオ資料。"
+    },
+
+    th: {
+      "ch.eyebrow": "แหล่งจำหน่าย · สื่อ · พันธมิตร",
+      "ch.title": "ทุกที่ที่คุณจะพบ ESSENGE",
+      "ch.desc": "ร้านค้าในเกาหลี ร้านค้าต่างประเทศ ช่องทางที่เราดูแล และสตูดิโอพันธมิตร รวมไว้ในที่เดียว",
+
+      "cht.domestic": "ร้านค้าอย่างเป็นทางการในเกาหลี",
+      "chd.domestic": "ร้านค้าอย่างเป็นทางการของเราในเกาหลี — Coupang, NAVER, Auction, Gmarket กำลังเชื่อมลิงก์",
+      "cht.global": "ร้านค้าอย่างเป็นทางการต่างประเทศ",
+      "chd.global": "ซื้อจากนอกเกาหลี — Amazon สหรัฐฯ และ Shopee 8 ประเทศ เลือกประเทศของคุณ",
+      "cht.media": "สื่อและ SNS อย่างเป็นทางการ",
+      "chd.media": "ช่องทางที่เราดูแลเอง",
+      "cht.digital": "ธุรกิจดิจิทัลและครีเอทีฟ",
+      "chd.digital": "แพลตฟอร์มที่สตูดิโอของเรารับงานออกแบบ คอนเทนต์ และสินค้าดิจิทัล",
+      "cht.partner": "ช่องทางพันธมิตร",
+      "chd.partner": "ช่องทางที่เราสนับสนุนและร่วมงานด้วย",
+
+      "ch.badge.buy": "ที่ซื้อ",
+      "ch.badge.soon": "เร็ว ๆ นี้",
+      "ch.badge.prep": "กำลังจะเปิด",
+
+      "country.sg": "สิงคโปร์",
+      "country.tw": "ไต้หวัน",
+      "country.my": "มาเลเซีย",
+      "country.th": "ไทย",
+      "country.vn": "เวียดนาม",
+      "country.ph": "ฟิลิปปินส์",
+      "country.mx": "เม็กซิโก",
+      "country.br": "บราซิล",
+
+      "chn.d.coupang": "ร้านแบรนด์ Coupang อย่างเป็นทางการ — เร็ว ๆ นี้",
+      "chn.d.naver": "NAVER SmartStore และร้านแบรนด์ — เร็ว ๆ นี้",
+      "chn.d.auction": "Auction ร้านอย่างเป็นทางการ — เร็ว ๆ นี้",
+      "chn.d.gmarket": "Gmarket ร้านอย่างเป็นทางการ — เร็ว ๆ นี้",
+      "chn.d.shopee": "ร้าน Shopee อย่างเป็นทางการ",
+      "chn.d.instagram": "Instagram อย่างเป็นทางการ — เร็ว ๆ นี้",
+      "chn.d.gumroad": "สินค้าดิจิทัลและไฟล์จากสตูดิโอ"
+    },
+
+    vi: {
+      "ch.eyebrow": "NƠI MUA · TRUYỀN THÔNG · ĐỐI TÁC",
+      "ch.title": "Mọi nơi bạn có thể tìm thấy ESSENGE",
+      "ch.desc": "Cửa hàng tại Hàn Quốc, cửa hàng quốc tế, các kênh chúng tôi vận hành và studio đối tác — tất cả ở một nơi.",
+
+      "cht.domestic": "Cửa hàng chính thức tại Hàn Quốc",
+      "chd.domestic": "Các cửa hàng chính thức tại Hàn Quốc — Coupang, NAVER, Auction, Gmarket. Liên kết đang được kết nối.",
+      "cht.global": "Cửa hàng chính thức quốc tế",
+      "chd.global": "Mua ngoài Hàn Quốc — Amazon Mỹ và Shopee tại tám quốc gia. Chọn quốc gia của bạn.",
+      "cht.media": "Truyền thông & SNS chính thức",
+      "chd.media": "Những kênh do chúng tôi tự vận hành.",
+      "cht.digital": "Kinh doanh số & sáng tạo",
+      "chd.digital": "Nơi studio của chúng tôi nhận thiết kế, nội dung và sản phẩm số.",
+      "cht.partner": "Kênh đối tác & liên kết",
+      "chd.partner": "Những kênh chúng tôi tài trợ và hợp tác.",
+
+      "ch.badge.buy": "NƠI MUA",
+      "ch.badge.soon": "Sắp có liên kết",
+      "ch.badge.prep": "Sắp mở",
+
+      "country.sg": "Singapore",
+      "country.tw": "Đài Loan",
+      "country.my": "Malaysia",
+      "country.th": "Thái Lan",
+      "country.vn": "Việt Nam",
+      "country.ph": "Philippines",
+      "country.mx": "Mexico",
+      "country.br": "Brazil",
+
+      "chn.d.coupang": "Cửa hàng thương hiệu Coupang — sắp có liên kết.",
+      "chn.d.naver": "NAVER SmartStore và cửa hàng thương hiệu — sắp có liên kết.",
+      "chn.d.auction": "Auction, cửa hàng chính thức — sắp có liên kết.",
+      "chn.d.gmarket": "Gmarket, cửa hàng chính thức — sắp có liên kết.",
+      "chn.d.shopee": "Cửa hàng Shopee chính thức.",
+      "chn.d.instagram": "Instagram chính thức — sắp có liên kết.",
+      "chn.d.gumroad": "Sản phẩm số và tài liệu studio."
+    },
+
+    ms: {
+      "ch.eyebrow": "TEMPAT BELI · MEDIA · RAKAN",
+      "ch.title": "Semua tempat anda boleh temui ESSENGE",
+      "ch.desc": "Kedai di Korea, kedai antarabangsa, saluran yang kami uruskan dan studio rakan — semuanya di satu tempat.",
+
+      "cht.domestic": "Kedai rasmi di Korea",
+      "chd.domestic": "Kedai rasmi kami di Korea — Coupang, NAVER, Auction, Gmarket. Pautan sedang disambungkan.",
+      "cht.global": "Kedai rasmi antarabangsa",
+      "chd.global": "Beli di luar Korea — Amazon AS dan Shopee di lapan negara. Pilih negara anda.",
+      "cht.media": "Media & SNS rasmi",
+      "chd.media": "Saluran yang kami uruskan sendiri.",
+      "cht.digital": "Perniagaan digital & kreatif",
+      "chd.digital": "Platform tempat studio kami menerima kerja reka bentuk, kandungan dan produk digital.",
+      "cht.partner": "Saluran rakan & gabungan",
+      "chd.partner": "Saluran yang kami tajai dan bekerja sama.",
+
+      "ch.badge.buy": "BELI DI SINI",
+      "ch.badge.soon": "Akan datang",
+      "ch.badge.prep": "Akan dibuka",
+
+      "country.sg": "Singapura",
+      "country.tw": "Taiwan",
+      "country.my": "Malaysia",
+      "country.th": "Thailand",
+      "country.vn": "Vietnam",
+      "country.ph": "Filipina",
+      "country.mx": "Mexico",
+      "country.br": "Brazil",
+
+      "chn.d.coupang": "Kedai jenama Coupang — pautan akan datang.",
+      "chn.d.naver": "NAVER SmartStore dan kedai jenama — pautan akan datang.",
+      "chn.d.auction": "Auction, kedai rasmi — pautan akan datang.",
+      "chn.d.gmarket": "Gmarket, kedai rasmi — pautan akan datang.",
+      "chn.d.shopee": "Kedai Shopee rasmi.",
+      "chn.d.instagram": "Instagram rasmi — pautan akan datang.",
+      "chn.d.gumroad": "Produk digital dan bahan studio."
+    },
+
+    es: {
+      "ch.eyebrow": "DÓNDE COMPRAR · MEDIOS · SOCIOS",
+      "ch.title": "Todos los lugares donde encontrar ESSENGE",
+      "ch.desc": "Tiendas en Corea, tiendas internacionales, nuestros canales y los estudios con los que trabajamos, en un solo lugar.",
+
+      "cht.domestic": "Tiendas oficiales en Corea",
+      "chd.domestic": "Nuestras tiendas oficiales en Corea — Coupang, NAVER, Auction y Gmarket. Los enlaces se están conectando.",
+      "cht.global": "Tiendas oficiales internacionales",
+      "chd.global": "Compra fuera de Corea — Amazon EE. UU. y Shopee en ocho países. Elige tu país.",
+      "cht.media": "Medios y redes oficiales",
+      "chd.media": "Los canales que gestionamos nosotros.",
+      "cht.digital": "Negocio digital y creativo",
+      "chd.digital": "Plataformas donde nuestro estudio realiza diseño, contenido y productos digitales.",
+      "cht.partner": "Canales asociados",
+      "chd.partner": "Canales que patrocinamos y con los que colaboramos.",
+
+      "ch.badge.buy": "DÓNDE COMPRAR",
+      "ch.badge.soon": "Enlace próximamente",
+      "ch.badge.prep": "Próxima apertura",
+
+      "country.sg": "Singapur",
+      "country.tw": "Taiwán",
+      "country.my": "Malasia",
+      "country.th": "Tailandia",
+      "country.vn": "Vietnam",
+      "country.ph": "Filipinas",
+      "country.mx": "México",
+      "country.br": "Brasil",
+
+      "chn.d.coupang": "Tienda oficial de Coupang — enlace próximamente.",
+      "chn.d.naver": "NAVER SmartStore y tienda oficial — enlace próximamente.",
+      "chn.d.auction": "Auction, tienda oficial — enlace próximamente.",
+      "chn.d.gmarket": "Gmarket, tienda oficial — enlace próximamente.",
+      "chn.d.shopee": "Tienda oficial de Shopee.",
+      "chn.d.instagram": "Instagram oficial — enlace próximamente.",
+      "chn.d.gumroad": "Productos digitales y recursos del estudio."
+    },
+
+    pt: {
+      "ch.eyebrow": "ONDE COMPRAR · MÍDIA · PARCEIROS",
+      "ch.title": "Todos os lugares onde encontrar a ESSENGE",
+      "ch.desc": "Lojas na Coreia, lojas internacionais, nossos canais e os estúdios parceiros — tudo em um só lugar.",
+
+      "cht.domestic": "Lojas oficiais na Coreia",
+      "chd.domestic": "Nossas lojas oficiais na Coreia — Coupang, NAVER, Auction e Gmarket. Os links estão sendo conectados.",
+      "cht.global": "Lojas oficiais internacionais",
+      "chd.global": "Compre fora da Coreia — Amazon EUA e Shopee em oito países. Escolha seu país.",
+      "cht.media": "Mídia e redes oficiais",
+      "chd.media": "Os canais que administramos.",
+      "cht.digital": "Negócios digitais e criativos",
+      "chd.digital": "Plataformas onde nosso estúdio realiza design, conteúdo e produtos digitais.",
+      "cht.partner": "Canais parceiros",
+      "chd.partner": "Canais que patrocinamos e com os quais colaboramos.",
+
+      "ch.badge.buy": "ONDE COMPRAR",
+      "ch.badge.soon": "Link em breve",
+      "ch.badge.prep": "Em breve",
+
+      "country.sg": "Singapura",
+      "country.tw": "Taiwan",
+      "country.my": "Malásia",
+      "country.th": "Tailândia",
+      "country.vn": "Vietnã",
+      "country.ph": "Filipinas",
+      "country.mx": "México",
+      "country.br": "Brasil",
+
+      "chn.d.coupang": "Loja oficial da Coupang — link em breve.",
+      "chn.d.naver": "NAVER SmartStore e loja oficial — link em breve.",
+      "chn.d.auction": "Auction, loja oficial — link em breve.",
+      "chn.d.gmarket": "Gmarket, loja oficial — link em breve.",
+      "chn.d.shopee": "Loja oficial da Shopee.",
+      "chn.d.instagram": "Instagram oficial — link em breve.",
+      "chn.d.gumroad": "Produtos digitais e materiais do estúdio."
+    }
+  };
+})();

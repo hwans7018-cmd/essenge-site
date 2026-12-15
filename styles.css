@@ -170,17 +170,39 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 .channels{background:var(--ink-2);color:var(--cream)}
 .channels .section-head h2{color:var(--cream)}
 .channels .section-head .lead{color:rgba(247,243,236,.7)}
-.channel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.ch-card{position:relative;display:flex;flex-direction:column;gap:10px;padding:24px 22px 22px;background:rgba(247,243,236,.04);border:1px solid rgba(247,243,236,.13);transition:background .25s,border-color .25s,transform .25s}
+.ch-tiers{display:flex;flex-direction:column;gap:clamp(26px,3.6vw,44px)}
+.ch-tier{border-top:1px solid rgba(247,243,236,.16);padding-top:clamp(16px,2vw,22px)}
+.ch-tier-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ch-tier-num{font-family:var(--serif);font-size:.8rem;letter-spacing:.24em;color:var(--gold-soft)}
+.ch-tier-title{font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.5rem);font-weight:400;color:#fff;margin:0}
+.ch-tier-desc{font-size:.86rem;color:rgba(247,243,236,.62);margin:8px 0 18px;max-width:66ch;line-height:1.6}
+.ch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:12px}
+.ch-card{position:relative;display:flex;flex-direction:column;gap:5px;padding:16px 16px 15px;background:rgba(247,243,236,.04);border:1px solid rgba(247,243,236,.13);transition:background .25s,border-color .25s,transform .25s;min-height:124px}
 .ch-card:hover{background:rgba(247,243,236,.08);border-color:rgba(217,195,160,.5);transform:translateY(-3px)}
-.ch-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.ch-ico{font-size:1.15rem;line-height:1}
-.ch-type{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft)}
-.ch-name{font-family:var(--serif);font-size:1.12rem;line-height:1.3;color:#fff}
-.ch-desc{font-size:.82rem;color:rgba(247,243,236,.66);line-height:1.55}
-.ch-arrow{margin-top:auto;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft)}
+.ch-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;min-height:26px}
+.ch-ico{font-size:1.05rem;line-height:1;color:var(--gold-soft)}
+.ch-flag{display:inline-flex;width:34px;height:23px;overflow:hidden;border-radius:3px;box-shadow:0 0 0 1px rgba(247,243,236,.22);flex:none}
+.ch-flag img{width:100%;height:100%;object-fit:cover;display:block}
+.ch-badge{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:4px 8px;line-height:1;border:1px solid transparent;white-space:nowrap}
+.ch-badge.is-buy{background:var(--gold);border-color:var(--gold);color:#14140f}
+.ch-badge.is-soon{color:rgba(247,243,236,.55);border-color:rgba(247,243,236,.24);font-weight:500}
+.ch-name{font-family:var(--serif);font-size:1.06rem;line-height:1.25;color:#fff}
+.ch-sub{font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-soft)}
+.ch-desc{font-size:.78rem;color:rgba(247,243,236,.62);line-height:1.5;margin-top:auto}
 .ch-card.is-static{cursor:default}
 .ch-card.is-static:hover{transform:none;border-color:rgba(247,243,236,.13);background:rgba(247,243,236,.04)}
+
+/* highlighted global tier */
+.ch-tier.is-featured{background:linear-gradient(180deg,rgba(217,195,160,.12),rgba(247,243,236,.02));border:1px solid rgba(217,195,160,.42);padding:clamp(20px,2.8vw,32px)}
+.ch-tier.is-featured .ch-tier-num{color:var(--gold)}
+.ch-tier.is-featured .ch-tier-title{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+.ch-tier.is-featured .ch-tier-desc{color:rgba(247,243,236,.72)}
+.ch-tier.is-featured .ch-grid{grid-template-columns:repeat(auto-fill,minmax(196px,1fr))}
+.ch-tier.is-featured .ch-card{background:rgba(20,20,15,.42);border-color:rgba(217,195,160,.32)}
+.ch-tier.is-featured .ch-card:hover{background:rgba(20,20,15,.62);border-color:var(--gold)}
+.ch-tier.is-featured .ch-flag{width:38px;height:26px}
+.ch-tier.is-featured .ch-name{font-size:1.12rem}
+.ch-tier.is-featured .ch-badge.is-buy{font-size:.64rem;letter-spacing:.17em;padding:5px 9px}
 
 /* ---------- company ---------- */
 .company{background:var(--paper)}
@@ -277,6 +299,13 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
   .ing-grid{grid-template-columns:1fr}
   .ba-grid{grid-template-columns:1fr}
   .hero-badges{font-size:.72rem;gap:8px 16px}
+  .ch-grid,.ch-tier.is-featured .ch-grid{grid-template-columns:1fr 1fr;gap:9px}
+  .ch-card{padding:13px 12px;min-height:0}
+  .ch-tier.is-featured{padding:16px 13px}
+  .ch-flag,.ch-tier.is-featured .ch-flag{width:28px;height:19px}
+  .ch-badge,.ch-tier.is-featured .ch-badge.is-buy{font-size:.54rem;letter-spacing:.1em;padding:3px 6px}
+  .ch-name,.ch-tier.is-featured .ch-name{font-size:.92rem}
+  .ch-desc{font-size:.72rem}
 }
 
 /* ---------- brand mark (header / footer) ---------- */

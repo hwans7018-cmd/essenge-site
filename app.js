@@ -17,19 +17,64 @@
     { code: "pt",   flag: "🇧🇷", native: "Português",       label: "PT",    html: "pt", flagImg: "assets/flags/br.png" }
   ];
 
-  /* Channel hub — add an entry here and it appears on the page.
-     desc / role are i18n keys; url null = card shown without a link. */
-  var CHANNELS = [
-    { name: "ESSENGE TV",                     ico: "▶",  roleKey: "ctype.brand",    descKey: "ch1d",  url: "https://www.youtube.com/@essenge" },
-    { name: "깊은밤 이야기 속으로",            ico: "▶",  roleKey: "ctype.story",    descKey: "ch2d",  url: "https://www.youtube.com/@DeepNightNarrates_77" },
-    { name: "세종대왕 리얼 인사이트",          ico: "▶",  roleKey: "ctype.history",  descKey: "ch3d",  url: "https://www.youtube.com/channel/UCbyClanm6_6sacBmiX1NKmw" },
-    { name: "Chora Orvyn",                    ico: "♪",  roleKey: "ctype.artist",   descKey: "ch4d",  url: "https://www.youtube.com/@ChoraOrvyn" },
-    { name: "Amazon US",                      ico: "🛒", roleKey: "ctype.store",    descKey: "ch5d",  url: "https://www.amazon.com/dp/B0HVHVDQDZ" },
-    { name: "Shopee",                         ico: "🛒", roleKey: "ctype.store",    descKey: "ch6d",  url: null },
-    { name: "Postype",                        ico: "✎",  roleKey: "ctype.platform", descKey: "ch7d",  url: "https://www.postype.com/@essengeprofessional" },
-    { name: "Kmong",                          ico: "✎",  roleKey: "ctype.platform", descKey: "ch8d",  url: "https://kmong.com/@에센지" },
-    { name: "Soomgo",                         ico: "✎",  roleKey: "ctype.platform", descKey: "ch9d",  url: "https://soomgo.com/profile/users/12171736" },
-    { name: "Naver Blog",                     ico: "✎",  roleKey: "ctype.blog",     descKey: "ch10d", url: "https://blog.naver.com/hwans77" }
+  /* Channel hub — five tiers. Add an item and it appears on the page.
+     nameKey overrides name (localised), typeKey is the small line under the name,
+     descKey is the description, url null = card shown without a link (with a
+     "coming soon" badge). flag = PNG under assets/flags/. */
+  var CHANNEL_TIERS = [
+    {
+      id: "domestic",
+      titleKey: "cht.domestic", descKey: "chd.domestic",
+      items: [
+        { name: "Coupang",          flag: "kr", typeKey: "ctype.store", descKey: "chn.d.coupang", url: null },
+        { name: "NAVER SmartStore", flag: "kr", typeKey: "ctype.store", descKey: "chn.d.naver",   url: null },
+        { name: "Auction",          flag: "kr", typeKey: "ctype.store", descKey: "chn.d.auction", url: null },
+        { name: "Gmarket",          flag: "kr", typeKey: "ctype.store", descKey: "chn.d.gmarket", url: null }
+      ]
+    },
+    {
+      id: "global", featured: true,
+      titleKey: "cht.global", descKey: "chd.global",
+      items: [
+        { name: "Amazon US", sub: "B0HVHVDQDZ", flag: "us", typeKey: "ctype.store", descKey: "ch5d", url: "https://www.amazon.com/dp/B0HVHVDQDZ" },
+        { nameKey: "country.sg", sub: "Shopee · essenge.sg", flag: "sg", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.sg/essenge.sg" },
+        { nameKey: "country.tw", sub: "Shopee · essengewl", flag: "tw", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.tw/essengewl" },
+        { nameKey: "country.my", sub: "Shopee · essengera", flag: "my", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.my/essengera" },
+        { nameKey: "country.th", sub: "Shopee · essengedl", flag: "th", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.co.th/essengedl" },
+        { nameKey: "country.vn", sub: "Shopee · essengeuy", flag: "vn", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.vn/essengeuy" },
+        { nameKey: "country.ph", sub: "Shopee · essengekm", flag: "ph", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.ph/essengekm" },
+        { nameKey: "country.mx", sub: "Shopee · essengefi", flag: "mx", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.mx/essengefi" },
+        { nameKey: "country.br", sub: "Shopee · essengend", flag: "br", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.br/essengend" }
+      ]
+    },
+    {
+      id: "media",
+      titleKey: "cht.media", descKey: "chd.media",
+      items: [
+        { name: "ESSENGE TV", ico: "▶", typeKey: "ctype.brand", descKey: "ch1d", url: "https://www.youtube.com/@essenge" },
+        { name: "Instagram",  ico: "◎", typeKey: "ctype.brand", descKey: "chn.d.instagram", url: null },
+        { name: "Naver Blog", ico: "✎", typeKey: "ctype.blog",  descKey: "ch10d", url: "https://blog.naver.com/hwans77" }
+      ]
+    },
+    {
+      id: "digital",
+      titleKey: "cht.digital", descKey: "chd.digital",
+      items: [
+        { name: "Postype", ico: "✎", typeKey: "ctype.platform", descKey: "ch7d", url: "https://www.postype.com/@essengeprofessional" },
+        { name: "Kmong", ico: "✎", typeKey: "ctype.platform", descKey: "ch8d", url: "https://kmong.com/@에센지" },
+        { name: "Soomgo", ico: "✎", typeKey: "ctype.platform", descKey: "ch9d", url: "https://soomgo.com/profile/users/12171736" },
+        { name: "Gumroad", ico: "✎", typeKey: "ctype.platform", descKey: "chn.d.gumroad", url: "https://essengeprofessional.gumroad.com" }
+      ]
+    },
+    {
+      id: "partner",
+      titleKey: "cht.partner", descKey: "chd.partner",
+      items: [
+        { name: "Chora Orvyn", ico: "♪", typeKey: "ctype.artist", descKey: "ch4d", url: "https://www.youtube.com/@ChoraOrvyn" },
+        { name: "세종대왕 리얼 인사이트", ico: "▶", typeKey: "ctype.history", descKey: "ch3d", url: "https://www.youtube.com/channel/UCbyClanm6_6sacBmiX1NKmw" },
+        { name: "깊은밤 이야기 속으로", ico: "▶", typeKey: "ctype.story", descKey: "ch2d", url: "https://www.youtube.com/@DeepNightNarrates_77" }
+      ]
+    }
   ];
 
   /* Gallery — detail pages, classic pages, brand & catalog visuals.
@@ -129,26 +174,68 @@
     });
   }
 
+  function channelCard(it, dict) {
+    var card = document.createElement(it.url ? "a" : "div");
+    card.className = "ch-card" + (it.url ? "" : " is-static") + (it.flag ? " has-flag" : "");
+    if (it.url) {
+      card.href = it.url;
+      card.target = "_blank";
+      card.rel = "noopener";
+    }
+    var name = it.nameKey ? t(dict, it.nameKey) : it.name;
+    var badge = it.url
+      ? '<span class="ch-badge is-buy">' + esc(t(dict, "ch.badge.buy")) + "</span>"
+      : '<span class="ch-badge is-soon">' + esc(t(dict, "ch.badge.soon")) + "</span>";
+    var mark = it.flag
+      ? '<span class="ch-flag"><img src="assets/flags/' + it.flag + '.png" alt="" width="34" height="23" loading="lazy"></span>'
+      : '<span class="ch-ico" aria-hidden="true">' + (it.ico || "") + "</span>";
+    var sub = it.sub || t(dict, it.typeKey);
+    card.innerHTML =
+      '<span class="ch-card-top">' + mark + badge + "</span>" +
+      '<span class="ch-name">' + esc(name) + "</span>" +
+      '<span class="ch-sub">' + esc(sub) + "</span>" +
+      '<span class="ch-desc">' + esc(t(dict, it.descKey)) + "</span>";
+    return card;
+  }
+
   function buildChannels(lang) {
-    var grid = document.getElementById("channelGrid");
-    if (!grid) return;
+    var host = document.getElementById("channelTiers");
+    if (!host) return;
     var dict = window.I18N[lang] || window.I18N.en;
-    grid.innerHTML = "";
-    CHANNELS.forEach(function (c) {
-      var card = document.createElement(c.url ? "a" : "div");
-      card.className = "ch-card" + (c.url ? "" : " is-static");
-      if (c.url) {
-        card.href = c.url;
-        card.target = "_blank";
-        card.rel = "noopener";
-      }
-      card.innerHTML =
-        '<span class="ch-top"><span class="ch-ico" aria-hidden="true">' + c.ico + "</span>" +
-        '<span class="ch-type">' + t(dict, c.roleKey) + "</span></span>" +
-        '<span class="ch-name">' + c.name + "</span>" +
-        '<span class="ch-desc">' + t(dict, c.descKey) + "</span>" +
-        (c.url ? '<span class="ch-arrow">' + t(dict, "ch.open") + " →</span>" : "");
-      grid.appendChild(card);
+    host.innerHTML = "";
+    CHANNEL_TIERS.forEach(function (tier, i) {
+      var sec = document.createElement("section");
+      sec.className = "ch-tier" + (tier.featured ? " is-featured" : "");
+      sec.id = "ch-" + tier.id;
+
+      var head = document.createElement("div");
+      head.className = "ch-tier-head";
+      head.innerHTML = '<span class="ch-tier-num">' + ("0" + (i + 1)).slice(-2) + "</span>" +
+        '<h3 class="ch-tier-title">' + esc(t(dict, tier.titleKey)) + "</h3>";
+
+      var desc = document.createElement("p");
+      desc.className = "ch-tier-desc";
+      desc.textContent = t(dict, tier.descKey);
+
+      var grid = document.createElement("div");
+      grid.className = "ch-grid";
+      tier.items.forEach(function (it) { grid.appendChild(channelCard(it, dict)); });
+
+      sec.appendChild(head);
+      sec.appendChild(desc);
+      sec.appendChild(grid);
+      host.appendChild(sec);
+    });
+  }
+
+  /* Channel-hub dictionaries (i18n-channels.js) are layered over the base ones. */
+  function mergeChannelI18n() {
+    var ext = window.I18N_CH;
+    if (!ext) return;
+    Object.keys(ext).forEach(function (code) {
+      var base = window.I18N[code] || (window.I18N[code] = {});
+      var src = ext[code] || {};
+      Object.keys(src).forEach(function (k) { base[k] = src[k]; });
     });
   }
 
@@ -430,6 +517,7 @@
   }
 
   function boot() {
+    mergeChannelI18n();
     buildLangBar();
     initNav();
     initBrand();
