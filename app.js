@@ -388,8 +388,6 @@
     var modal = document.getElementById("langModal");
     var grid = document.getElementById("langModalGrid");
     if (!modal || !grid) return;
-    var forced = /[?&]welcome=1/.test(window.location.search);
-    if (!forced && hasSavedLang()) return;
     if (grid.children.length) { modal.hidden = false; document.body.style.overflow = "hidden"; return; }
 
     LANGUAGES.forEach(function (l) {
