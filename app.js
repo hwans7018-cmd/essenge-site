@@ -5,16 +5,16 @@
   window.I18N = window.I18N || {};
 
   var LANGUAGES = [
-    { code: "en",   flag: "🇺🇸", native: "English",         label: "EN",    html: "en" },
-    { code: "ko",   flag: "🇰🇷", native: "한국어",          label: "KR",    html: "ko" },
-    { code: "zhCN", flag: "🇨🇳", native: "简体中文",        label: "简体",  html: "zh-Hans" },
-    { code: "zhTW", flag: "🇹🇼", native: "繁體中文",        label: "繁體",  html: "zh-Hant" },
-    { code: "ja",   flag: "🇯🇵", native: "日本語",          label: "日本語", html: "ja" },
-    { code: "th",   flag: "🇹🇭", native: "ภาษาไทย",         label: "TH",    html: "th" },
-    { code: "vi",   flag: "🇻🇳", native: "Tiếng Việt",      label: "VI",    html: "vi" },
-    { code: "ms",   flag: "🇲🇾", native: "Bahasa Melayu",   label: "MS",    html: "ms" },
-    { code: "es",   flag: "🇲🇽", native: "Español",         label: "ES",    html: "es" },
-    { code: "pt",   flag: "🇧🇷", native: "Português",       label: "PT",    html: "pt" }
+    { code: "en",   flag: "🇺🇸", native: "English",         label: "EN",    html: "en", flagImg: "assets/flags/us.png" },
+    { code: "ko",   flag: "🇰🇷", native: "한국어",          label: "KR",    html: "ko", flagImg: "assets/flags/kr.png" },
+    { code: "zhCN", flag: "🇨🇳", native: "简体中文",        label: "简体",  html: "zh-Hans", flagImg: "assets/flags/cn.png" },
+    { code: "zhTW", flag: "🇹🇼", native: "繁體中文",        label: "繁體",  html: "zh-Hant", flagImg: "assets/flags/tw.png" },
+    { code: "ja",   flag: "🇯🇵", native: "日本語",          label: "日本語", html: "ja", flagImg: "assets/flags/jp.png" },
+    { code: "th",   flag: "🇹🇭", native: "ภาษาไทย",         label: "TH",    html: "th", flagImg: "assets/flags/th.png" },
+    { code: "vi",   flag: "🇻🇳", native: "Tiếng Việt",      label: "VI",    html: "vi", flagImg: "assets/flags/vn.png" },
+    { code: "ms",   flag: "🇲🇾", native: "Bahasa Melayu",   label: "MS",    html: "ms", flagImg: "assets/flags/my.png" },
+    { code: "es",   flag: "🇲🇽", native: "Español",         label: "ES",    html: "es", flagImg: "assets/flags/mx.png" },
+    { code: "pt",   flag: "🇧🇷", native: "Português",       label: "PT",    html: "pt", flagImg: "assets/flags/br.png" }
   ];
 
   /* Channel hub — add an entry here and it appears on the page.
@@ -66,7 +66,7 @@
       b.className = "lang-btn";
       b.dataset.lang = l.code;
       b.setAttribute("aria-pressed", "false");
-      b.innerHTML = '<span class="flag" aria-hidden="true">' + l.flag + "</span>" +
+      b.innerHTML = '<span class="flag"><img src="' + l.flagImg + '" alt="" width="22" height="15" loading="lazy"></span>" +
                     '<span class="native">' + l.native + "</span>" +
                     '<span class="code">' + l.label + "</span>";
       b.addEventListener("click", function () { setLang(l.code); closeWelcome(true); });
@@ -180,7 +180,7 @@
       b.type = "button";
       b.className = "lang-card";
       b.dataset.lang = l.code;
-      b.innerHTML = '<span class="flag" aria-hidden="true">' + l.flag + "</span>" +
+      b.innerHTML = '<span class="flag"><img src="' + l.flagImg + '" alt="" width="22" height="15" loading="lazy"></span>" +
                     '<span class="native">' + l.native + "</span>" +
                     '<span class="code">' + l.label + "</span>";
       b.addEventListener("click", function () {
