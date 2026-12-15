@@ -26,25 +26,25 @@
       id: "domestic",
       titleKey: "cht.domestic", descKey: "chd.domestic",
       items: [
-        { name: "Coupang",          flag: "kr", typeKey: "ctype.store", descKey: "chn.d.coupang", url: null },
-        { name: "NAVER SmartStore", flag: "kr", typeKey: "ctype.store", descKey: "chn.d.naver",   url: null },
-        { name: "Auction",          flag: "kr", typeKey: "ctype.store", descKey: "chn.d.auction", url: null },
-        { name: "Gmarket",          flag: "kr", typeKey: "ctype.store", descKey: "chn.d.gmarket", url: null }
+        { name: "Coupang",          flag: "kr", store: true, typeKey: "ctype.store", descKey: "chn.d.coupang", url: null },
+        { name: "NAVER SmartStore", flag: "kr", store: true, typeKey: "ctype.store", descKey: "chn.d.naver",   url: null },
+        { name: "Auction",          flag: "kr", store: true, typeKey: "ctype.store", descKey: "chn.d.auction", url: null },
+        { name: "Gmarket",          flag: "kr", store: true, typeKey: "ctype.store", descKey: "chn.d.gmarket", url: null }
       ]
     },
     {
       id: "global", featured: true,
       titleKey: "cht.global", descKey: "chd.global",
       items: [
-        { name: "Amazon US", sub: "B0HVHVDQDZ", flag: "us", typeKey: "ctype.store", descKey: "ch5d", url: "https://www.amazon.com/dp/B0HVHVDQDZ" },
-        { nameKey: "country.sg", sub: "Shopee · essenge.sg", flag: "sg", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.sg/essenge.sg" },
-        { nameKey: "country.tw", sub: "Shopee · essengewl", flag: "tw", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.tw/essengewl" },
-        { nameKey: "country.my", sub: "Shopee · essengera", flag: "my", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.my/essengera" },
-        { nameKey: "country.th", sub: "Shopee · essengedl", flag: "th", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.co.th/essengedl" },
-        { nameKey: "country.vn", sub: "Shopee · essengeuy", flag: "vn", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.vn/essengeuy" },
-        { nameKey: "country.ph", sub: "Shopee · essengekm", flag: "ph", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.ph/essengekm" },
-        { nameKey: "country.mx", sub: "Shopee · essengefi", flag: "mx", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.mx/essengefi" },
-        { nameKey: "country.br", sub: "Shopee · essengend", flag: "br", typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.br/essengend" }
+        { name: "Amazon US", sub: "B0HVHVDQDZ", flag: "us", store: true, typeKey: "ctype.store", descKey: "ch5d", url: "https://www.amazon.com/dp/B0HVHVDQDZ" },
+        { nameKey: "country.sg", sub: "Shopee · essenge.sg", flag: "sg", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.sg/essenge.sg" },
+        { nameKey: "country.tw", sub: "Shopee · essengewl", flag: "tw", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.tw/essengewl" },
+        { nameKey: "country.my", sub: "Shopee · essengera", flag: "my", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.my/essengera" },
+        { nameKey: "country.th", sub: "Shopee · essengedl", flag: "th", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.co.th/essengedl" },
+        { nameKey: "country.vn", sub: "Shopee · essengeuy", flag: "vn", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.vn/essengeuy" },
+        { nameKey: "country.ph", sub: "Shopee · essengekm", flag: "ph", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.ph/essengekm" },
+        { nameKey: "country.mx", sub: "Shopee · essengefi", flag: "mx", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.mx/essengefi" },
+        { nameKey: "country.br", sub: "Shopee · essengend", flag: "br", store: true, typeKey: "ctype.store", descKey: "chn.d.shopee", url: "https://shopee.com.br/essengend" }
       ]
     },
     {
@@ -183,9 +183,14 @@
       card.rel = "noopener";
     }
     var name = it.nameKey ? t(dict, it.nameKey) : it.name;
-    var badge = it.url
-      ? '<span class="ch-badge is-buy">' + esc(t(dict, "ch.badge.buy")) + "</span>"
-      : '<span class="ch-badge is-soon">' + esc(t(dict, "ch.badge.soon")) + "</span>";
+    var badge;
+    if (it.url) {
+      badge = it.store
+        ? '<span class="ch-badge is-buy">' + esc(t(dict, "ch.badge.buy")) + "</span>"
+        : '<span class="ch-badge is-open">' + esc(t(dict, "ch.open")) + "</span>";
+    } else {
+      badge = '<span class="ch-badge is-soon">' + esc(t(dict, "ch.badge.soon")) + "</span>";
+    }
     var mark = it.flag
       ? '<span class="ch-flag"><img src="assets/flags/' + it.flag + '.png" alt="" width="34" height="23" loading="lazy"></span>'
       : '<span class="ch-ico" aria-hidden="true">' + (it.ico || "") + "</span>";

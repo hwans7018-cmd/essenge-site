@@ -186,6 +186,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 .ch-badge{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:4px 8px;line-height:1;border:1px solid transparent;white-space:nowrap}
 .ch-badge.is-buy{background:var(--gold);border-color:var(--gold);color:#14140f}
 .ch-badge.is-soon{color:rgba(247,243,236,.55);border-color:rgba(247,243,236,.24);font-weight:500}
+.ch-badge.is-open{color:var(--gold-soft);border-color:rgba(217,195,160,.42);font-weight:600}
 .ch-name{font-family:var(--serif);font-size:1.06rem;line-height:1.25;color:#fff}
 .ch-sub{font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-soft)}
 .ch-desc{font-size:.78rem;color:rgba(247,243,236,.62);line-height:1.5;margin-top:auto}
