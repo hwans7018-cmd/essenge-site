@@ -77,6 +77,31 @@
     }
   ];
 
+  /* Line-up — four product categories, eight products. Tab keys and card text
+     live in i18n-lineup.js (merged over the base dictionaries at start-up).
+     Products without a real photo use a typographic monogram card, never a
+     generated product image. */
+  var LINEUP_CATS = [
+    { id: "all",     tabKey: "lp.tab.all" },
+    { id: "healing", tabKey: "lp.tab.healing", nameKey: "lp.c1.name", kickerKey: "lp.c1.kicker", descKey: "lp.c1.desc" },
+    { id: "choco",   tabKey: "lp.tab.choco",   nameKey: "lp.c2.name", kickerKey: "lp.c2.kicker", descKey: "lp.c2.desc" },
+    { id: "multi",   tabKey: "lp.tab.multi",   nameKey: "lp.c3.name", kickerKey: "lp.c3.kicker", descKey: "lp.c3.desc" },
+    { id: "care",    tabKey: "lp.tab.care",    nameKey: "lp.c4.name", kickerKey: "lp.c4.kicker", descKey: "lp.c4.desc" }
+  ];
+
+  var LINEUP = [
+    { cat: "healing", img: "assets/lineup/power-p.webp",              nameKey: "lp.p1.name", descKey: "lp.p1.desc", specKey: "lp.p1.spec" },
+    { cat: "healing", img: "assets/lineup/soft-s.webp",               nameKey: "lp.p2.name", descKey: "lp.p2.desc", specKey: "lp.p2.spec" },
+    { cat: "healing", img: "assets/lineup/recovery-r.webp",           nameKey: "lp.p3.name", descKey: "lp.p3.desc", specKey: "lp.p3.spec" },
+    { cat: "choco",   img: "assets/lineup/chocolate-healing-perm.webp", nameKey: "lp.p4.name", descKey: "lp.p4.desc", specKey: "lp.p4.spec" },
+    { cat: "multi",   img: "assets/lineup/g8-multi-perm.webp",        nameKey: "lp.p5.name", descKey: "lp.p5.desc", specKey: "lp.p5.spec" },
+    { cat: "multi",   mono: "G7",                                     nameKey: "lp.p6.name", descKey: "lp.p6.desc", specKey: "lp.p6.spec" },
+    { cat: "care",    img: "assets/lineup/silk-mask-s1.webp",         nameKey: "lp.p7.name", descKey: "lp.p7.desc", specKey: "lp.p7.spec" },
+    { cat: "care",    mono: "HB",                                     nameKey: "lp.p8.name", descKey: "lp.p8.desc", specKey: "lp.p8.spec" }
+  ];
+
+  var lpState = { tab: "all" };
+
   /* Gallery — detail pages, classic pages, brand & catalog visuals.
      thumb/full live under assets/gallery/{thumb,full}/<key>.webp */
   var GALLERY = {
@@ -339,6 +364,80 @@
     });
   }
 
+  /* Line-up dictionaries (i18n-lineup.js) are layered over the base ones too. */
+  function mergeLineupI18n() {
+    var ext = window.I18N_LP;
+    if (!ext) return;
+    Object.keys(ext).forEach(function (code) {
+      var base = window.I18N[code] || (window.I18N[code] = {});
+      var src = ext[code] || {};
+      Object.keys(src).forEach(function (k) { base[k] = src[k]; });
+    });
+  }
+
+  function lineupCat(id) {
+    return LINEUP_CATS.filter(function (c) { return c.id === id; })[0] || LINEUP_CATS[0];
+  }
+
+  function buildLineup(lang) {
+    var tabsEl = document.getElementById("lpTabs");
+    var grid = document.getElementById("lpGrid");
+    var descEl = document.getElementById("lpCatDesc");
+    if (!tabsEl || !grid) return;
+    var dict = window.I18N[lang] || window.I18N.en;
+
+    tabsEl.innerHTML = "";
+    LINEUP_CATS.forEach(function (cat) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "lp-tab";
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", lpState.tab === cat.id ? "true" : "false");
+      b.textContent = t(dict, cat.tabKey);
+      b.addEventListener("click", function () {
+        if (lpState.tab === cat.id) return;
+        lpState.tab = cat.id;
+        buildLineup(document.body.getAttribute("data-lang") || "en");
+      });
+      tabsEl.appendChild(b);
+    });
+
+    var cur = lineupCat(lpState.tab);
+    if (descEl) {
+      if (cur.id === "all") {
+        descEl.hidden = true;
+        descEl.innerHTML = "";
+      } else {
+        descEl.hidden = false;
+        descEl.innerHTML = '<span class="lp-cat-kicker">' + esc(t(dict, cur.kickerKey)) + "</span>" + esc(t(dict, cur.descKey));
+      }
+    }
+
+    grid.innerHTML = "";
+    LINEUP.filter(function (it) { return cur.id === "all" || it.cat === cur.id; }).forEach(function (it) {
+      var cat = lineupCat(it.cat);
+      var name = t(dict, it.nameKey);
+      var chip = esc(t(dict, cat.nameKey));
+      var media;
+      if (it.img) {
+        media = '<div class="lp-media"><img src="' + it.img + '" alt="' + esc(name) + '" width="480" height="600" loading="lazy">' +
+                '<span class="lp-chip">' + chip + "</span></div>";
+      } else {
+        media = '<div class="lp-media is-mono"><span class="lp-chip">' + chip + "</span>" +
+                '<span class="lp-mono-wrap"><img class="lp-mono-star" src="assets/star.png" alt="" width="46" height="27">' +
+                '<span class="lp-mono">' + esc(it.mono) + "</span></span></div>";
+      }
+      var card = document.createElement("article");
+      card.className = "lp-card";
+      card.setAttribute("data-cat", it.cat);
+      card.innerHTML = media +
+        '<div class="lp-body"><h3 class="lp-name">' + esc(name) + "</h3>" +
+        '<p class="lp-desc">' + esc(t(dict, it.descKey)) + "</p>" +
+        '<p class="lp-spec">' + esc(t(dict, it.specKey)) + "</p></div>";
+      grid.appendChild(card);
+    });
+  }
+
   function setLang(code, persist) {
     var lang = window.I18N[code] ? code : "en";
     var dict = window.I18N[lang];
@@ -367,6 +466,7 @@
 
     buildChannels(lang);
     buildGallery(lang);
+    buildLineup(lang);
 
     if (persist !== false) {
       try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
@@ -618,6 +718,7 @@
 
   function boot() {
     mergeChannelI18n();
+    mergeLineupI18n();
     buildLangBar();
     initNav();
     initBrand();

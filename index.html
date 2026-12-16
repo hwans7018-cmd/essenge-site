@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="512x512">
 <link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=20261216g">
+<link rel="stylesheet" href="styles.css?v=20261216h">
 <link rel="preload" href="assets/product-cutout.png" as="image">
 </head>
 <body>
@@ -26,6 +26,7 @@
       <span class="brand-word">ESSENGE<span class="brand-sub">Professional</span></span>
     </a>
     <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#lineup" data-i18n="nav.lineup">Line-up</a>
       <a href="#product" data-i18n="nav.product">Product</a>
       <a href="#films" data-i18n="nav.film">Film</a>
       <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
@@ -68,6 +69,20 @@
         <img src="assets/product-cutout.png" alt="ESSENGE Protein Silk Mask NON-WASH S1 150 ml" width="587" height="1200">
         <span class="hero-ring" aria-hidden="true"></span>
       </div>
+    </div>
+  </section>
+
+  <section class="section lineup" id="lineup">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="lp.eyebrow">THE ESSENGE LINE-UP</p>
+        <h2 data-i18n="lp.title">Four categories, eight products.</h2>
+        <p class="lead" data-i18n="lp.desc">The full ESSENGE range — salon perms and daily care together. Choose a category to see the products.</p>
+      </div>
+      <div class="lp-tabs reveal" id="lpTabs" role="tablist" aria-label="Line-up"></div>
+      <p class="lp-catdesc reveal" id="lpCatDesc" hidden></p>
+      <div class="lp-grid" id="lpGrid"></div>
+      <p class="note reveal" data-i18n="lp.note">Product photos are from the ESSENGE catalogue. Specifications and packaging may vary by market.</p>
     </div>
   </section>
 
@@ -403,6 +418,7 @@
 <script src="i18n-2.js?v=20261216d"></script>
 <script src="i18n-3.js?v=20261216d"></script>
 <script src="i18n-channels.js?v=20261216c"></script>
-<script src="app.js?v=20261216j"></script>
+<script src="i18n-lineup.js?v=20261216a"></script>
+<script src="app.js?v=20261216k"></script>
 </body>
 </html>
