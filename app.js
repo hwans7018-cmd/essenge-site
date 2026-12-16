@@ -82,9 +82,15 @@
   var GALLERY = {
     detail: [
       { id: "ko", label: "한국어", items: [
-        { f: "detail-ko-1", lang: "KR", cap: "한 번 바르면 부드럽고 빛나는 머릿결" },
-        { f: "detail-ko-2", lang: "KR", cap: "한 번에 매끈하게 빗어내지 마세요" },
-        { f: "detail-ko-3", lang: "KR", cap: "한 번에 매끈하게, 노워시 헤어케어" }
+        { f: "detail-ko-1", lang: "KR", cap: "더 이상 씻어내지 마세요 — 10초 헤어살롱 케어" },
+        { f: "detail-ko-2", lang: "KR", cap: "20년 미용실 원장이 현장에서 찾은 해답" },
+        { f: "detail-ko-3", lang: "KR", cap: "매일의 드라이·고데기 손상, 10초 만에 모발 보호" },
+        { f: "detail-ko-4", lang: "KR", cap: "4가지 천연 추출물과 단백질 성분" },
+        { f: "detail-ko-5", lang: "KR", cap: "짙은 탈색 극손상 모발 — Before & After" },
+        { f: "detail-ko-6", lang: "KR", cap: "모든 웨이브펌 건조함 방지 — Before & After" },
+        { f: "detail-ko-7", lang: "KR", cap: "어떤 손상 염색모발도 촉촉하고 빛나게 — Before & After" },
+        { f: "detail-ko-8", lang: "KR", cap: "단 10초면 충분합니다 — 사용 방법" },
+        { f: "detail-ko-9", lang: "KR", cap: "에센지 프로테인 실크 마스크 S1 — 제품 사양" }
       ] },
       { id: "en", label: "English", items: [
         { f: "detail-en-1", lang: "EN", cap: "Smooth & Radiant Hair in One Touch" },
